@@ -22,45 +22,167 @@
 
 - Sam. 28 nov. · Ligue 1 · J12 : Nice 4–1 ESTAC Troyes (source : https://www.foot-national.com/data/match-foot-nice-troyes-433527.html)
 - Sam. 28 nov. · National 2 · Poule D · J8 : St Quentin O. 4–2 Bastia SC (source : https://www.foot-national.com/data/match-foot-saint-quentin-bastia-sc-443977.html)
+- Sam. 28 nov. · Coupe de France · 8e tour : Charleville Prix OAM 0–2 Stade de Reims (source : https://www.sportclub-reims.fr/2026/11/le-stade-de-reims-serieux-en-coupe-a-charleville/)
+- Sam. 28 nov. · Coupe de France · 8e tour : Cosne UCS 3–1 Sedan Ardennes CS (source : https://news.footeo.com/2026/11/29/coupe-de-france-tous-les-resultats-du-8e-tour-18953)
+- Sam. 28 nov. · Coupe du Grand Est · 4e tour : Reims FC Christo 0–2 Cormontreuil FC (source : https://www.sportcorico.com/championnat/grand-est-coupe-du-grand-est-5/phase-lgef/poule-unique)
+- Sam. 28 nov. · Coupe du Grand Est · 4e tour : AS Chartreux 2–0 A. L'Etoile Chapelaine (source : https://www.sportcorico.com/championnat/grand-est-coupe-du-grand-est-5/phase-lgef/poule-unique)
+- Dim. 29 nov. · Coupe du Grand Est · 4e tour : FC Côte des Blancs 1–1 Reims Murigny FP (source : https://www.sportcorico.com/championnat/grand-est-coupe-du-grand-est-5/phase-lgef/poule-unique)
+- Dim. 29 nov. · Coupe du Grand Est · 4e tour : US Eclaron 0–3 Épernay Champagne RC (source : https://www.sportcorico.com/championnat/grand-est-coupe-du-grand-est-5/phase-lgef/poule-unique)
+- Dim. 29 nov. · Coupe du Grand Est · 4e tour : Marnaval SC 2–4 Vitry FC (source : https://www.sportcorico.com/championnat/grand-est-coupe-du-grand-est-5/phase-lgef/poule-unique)
+- Dim. 29 nov. · Coupe du Grand Est · 4e tour : Alliance Sud Ouest F. Aubois 3–2 US Avize-Grauves (source : https://www.sportcorico.com/championnat/grand-est-coupe-du-grand-est-5/phase-lgef/poule-unique)
+- Dim. 29 nov. · Coupe du Grand Est · 4e tour : ES Fagnières 1–3 St Brice Courcelles (source : https://www.sportcorico.com/championnat/grand-est-coupe-du-grand-est-5/phase-lgef/poule-unique)
+- Dim. 29 nov. · Coupe du Grand Est · 4e tour : CA Villers-Semeuse 2–1 Olympique Charleville Prix AM 2 (source : https://www.sportcorico.com/championnat/grand-est-coupe-du-grand-est-5/phase-lgef/poule-unique)
+- Dim. 29 nov. · Coupe du Grand Est · 4e tour : Tournes Ren. Maz. AS 1–3 ES des Coteaux Sud (source : https://www.sportcorico.com/championnat/grand-est-coupe-du-grand-est-5/phase-lgef/poule-unique)
+- Dim. 29 nov. · Coupe du Grand Est · 4e tour : USIB Vaux-sur-Blaise 3–2 Chaumont FC (source : https://www.sportcorico.com/championnat/grand-est-coupe-du-grand-est-5/phase-lgef/poule-unique)
+- Sam. 28 nov. · Régional 1 · Poule A : Neuvillette Jamin 3–0 FC Saint-Méziéry (source : https://www.sportcorico.com/clubs/f-c-de-formation-la-neuvillette-jamin/rs-neuvillette-jamin-3)
+- Dim. 29 nov. · Régional 1 féminin : Stade de Reims féminines 1–6 AS Nancy Lorraine (source : https://epreuves.fff.fr/competition/engagement/449968-regional-1-feminine-idverde/phase/1/1/accueil)
+- Dim. 29 nov. · Régional 2 féminin · Poule A : Charleville Prix OAM (féminines) 6–0 Flize US (source : https://www.sportcorico.com/clubs/as-de-prix-les-mezieres/charleville-prix-oam-3)
+- Dim. 29 nov. · Régional 2 féminin · Poule A : Olympique Rémoise 7–0 Gueux AS (source : https://www.sportcorico.com/clubs/a-s-gueux-football/gueux-football-as-1)
+- Dim. 29 nov. · Régional 2 féminin · Poule A : Sedan Ardennes CS (féminines) 3–0 Bétheny FC (féminines) (source : https://epreuves.fff.fr/competition/engagement/451231-regional-2-fem-escates-centre-ouest/phase/1/1/resultats-et-calendrier)
+- Dim. 29 nov. · Régional 2 féminin · Poule B : AS Taissy (féminines) 6–1 Reims Bezannes Féminin (source : https://www.sportcorico.com/clubs/reims-bezannes-feminin-45/rbf)
+- Dim. 29 nov. · Régional 2 féminin · Poule B : St Dizier 2MO 2 null–null Neuvillette Jamin (féminines) (source : https://epreuves.fff.fr/competition/engagement/451231-regional-2-fem-escates-centre-ouest/phase/1/2/resultats-et-calendrier)
+- Dim. 29 nov. · Régional 2 féminin · Poule C : Vaudoise JS 3–0 Romilly Champagne FC (féminines) (source : https://epreuves.fff.fr/competition/engagement/451231-regional-2-fem-escates-centre-ouest/phase/1/3/resultats-et-calendrier)
+- Dim. 29 nov. · Régional 2 féminin · Poule C : St Gilles F.C. 1–2 AS Sarrey Montigny (féminines) (source : https://epreuves.fff.fr/competition/engagement/451231-regional-2-fem-escates-centre-ouest/phase/1/3/resultats-et-calendrier)
+- Dim. 29 nov. · Régional 2 féminin · Poule C : St André Foot null–null Chapelains RCS (féminines) (source : https://epreuves.fff.fr/competition/engagement/451231-regional-2-fem-escates-centre-ouest/phase/1/3/resultats-et-calendrier)
+- Dim. 29 nov. · Coupe Hauts-de-France : Laon US null–null Raismes FC (source : https://www.sportcorico.com/clubs/us-laon/laon-us-1)
+- Dim. 29 nov. · Départemental 1 Haute-Marne : SR Neuilly-l'Évéque null–null CO Langres (source : https://www.sportcorico.com/clubs/co-langres/langres)
+- Dim. 29 nov. · Régional 1 · Poule A : FC Bogny 2–1 Amneville CSO (source : https://epreuves.fff.fr/competition/engagement/449966-regional-1-homiris/phase/1/1/accueil)
+- Sam. 28 nov. · Régional 3 · Poule A : Nord Ardennes 0–0 Godbrange Hussigny CS (source : https://epreuves.fff.fr/competition/engagement/449973-regional-3-ihe-energies/phase/1/1/resultats-et-calendrier)
+- Sam. 28 nov. · Départemental 1 Haute-Marne : AS Sarrey Montigny 2 null–null St Geosmois FC 2 (source : https://epreuves.fff.fr/competition/engagement/449271-departemental-1-allianz-leseur/phase/1/1/accueil)
+- Dim. 29 nov. · Départemental 1 Haute-Marne : USIB Vaux-sur-Blaise 2 3–1 ECMR (source : https://epreuves.fff.fr/competition/engagement/449271-departemental-1-allianz-leseur/phase/1/1/accueil)
+- Dim. 29 nov. · Départemental 1 Haute-Marne : SL de l'Ornel à Chancenay 6–1 US Montier-en-Der (source : https://epreuves.fff.fr/competition/engagement/449271-departemental-1-allianz-leseur/phase/1/1/accueil)
+- Dim. 29 nov. · Départemental 1 Haute-Marne : Marnaval SC 2 4–0 FC Joinville-Vecqueville (source : https://epreuves.fff.fr/competition/engagement/449271-departemental-1-allianz-leseur/phase/1/1/accueil)
+- Dim. 29 nov. · Départemental 1 Haute-Marne : ES Andelot Rimaucourt Bourdons null–null FC Prez-Bourmont (source : https://epreuves.fff.fr/competition/engagement/449271-departemental-1-allianz-leseur/phase/1/1/accueil)
+- Dim. 29 nov. · D1 Ardennes : AS Boulzicourt null–null FC de Haybes (source : https://epreuves.fff.fr/competition/engagement/451477-seniors-h-d1-3-brasseurs/phase/1/1/accueil)
+- Dim. 29 nov. · D1 Ardennes : Olympique Charleville Prix AM 3 null–null USC Nouvion-sur-Meuse (source : https://epreuves.fff.fr/competition/engagement/451477-seniors-h-d1-3-brasseurs/phase/1/1/accueil)
+- Dim. 29 nov. · Départemental 1 Aube : SAF null–null Rosières OS 2 (source : https://epreuves.fff.fr/competition/engagement/454255-departemental-1/phase/1/1/accueil)
+- Dim. 29 nov. · Coupe du Grand Est · 4e tour : FC Nogentais null–null Rosières OS (source : https://epreuves.fff.fr/competition/engagement/458193-coupe-du-grand-est/phase/1/1/accueil)
 
 ### Basket
 
+- Sam. 28 nov. · Nationale masculine 2 · Poule D · J11 : HOLTZHEIM VOGESIA 88–80 EVEIL RECY SAINT MARTIN BASKET (source : https://competitions.ffbb.com/competitions/nm2/match/200000014598384)
 - Sam. 28 nov. · Pré Régionale féminine · Poule A · J1 : AAE Bohain (féminines) 83–31 Laon BB (féminines) (source : https://scorenco.com/basket/match-aae-bohain-f1-laon-basket-ball-f1-1kmtr?e=15404316)
 - Sam. 28 nov. · Régionale masculine · Division 2 · Poule A · J7 : Gauloise de Vitry-le-François 2 63–95 Association Cormontreuil Champagne Basket 2 (source : https://scorenco.com/basket/match-association-cormontreuil-champagne-basket-2-gauloise-de-vitry-le-francois-2-kukv?e=15250214)
 - Sam. 28 nov. · Régionale masculine · Division 2 · Poule A · J7 : Asp Ste Marie Aux Chenes - 2 95–51 La Fertonne Fère-Champenoise (source : https://scorenco.com/basket/match-asp-basket-ste-marie-aux-chenes-2-la-fertonne-fere-champenoise-ynbu?e=15250210)
 - Sam. 28 nov. · Pré Nationale masculine · Poule A · J7 : Metz Bc - 2 96–60 Entente Gaillarde Muizonnaise (source : https://scorenco.com/basket/match-entente-gaillarde-muizonnaise-metz-basket-club-2-1bon4?e=15250522)
 - Sam. 28 nov. · Nationale féminine 2 · Poule D · J10 : Flammes Carolo Basket (féminines) 2 80–75 C'Chartres Metropole Basket Femi (source : https://scorenco.com/basket/match-c-chartres-basket-feminin-f2-flammes-carolo-basket-f2-yn63?e=15065270)
-- Sam. 28 nov. · Nationale masculine 2 · Poule D · J11 : HOLTZHEIM VOGESIA 88–80 EVEIL RECY SAINT MARTIN BASKET (source : https://competitions.ffbb.com/competitions/nm2/match/200000014598384)
+- Sam. 28 nov. · Nationale masculine 3 · Poule G · J11 : GAULOISE DE VITRY LE FRANCOIS 94–85 AVANT GARDE de la MOTTE VESOUL (source : https://competitions.ffbb.com/competitions/nm3/match/200000014599409)
+- Sam. 28 nov. · Nationale masculine 3 · Poule G · J11 : IE BC SAINT ANDRE LES VERGERS 97–90 SCHIRRHEIN C.S.C.SN (source : https://competitions.ffbb.com/competitions/nm3/match/200000014599411)
+- Sam. 28 nov. · LF2 · J9 : Roche Vendée BC 74–70 Champagne Basket Féminin (source : https://www.sportclub-reims.fr/2026/11/voyage-cruel-a-la-roche-pour-le-champagne-basket-feminin/)
+- Sam. 28 nov. · Régionale masculine · Division 2 · Poule C · J8 : Pals Athletic Club Guise 95–63 Union Sportive De Boves Basket-B (source : https://competitions.ffbb.com/ligues/hdf/competitions/rm2?phase=200000002897555&poule=200000003055249&journee=8)
+- Sam. 28 nov. · Régionale masculine · Division 2 · Poule C · J8 : ESC Tergnier 88–54 Abc Meru (source : https://competitions.ffbb.com/ligues/hdf/competitions/rm2?phase=200000002897555&poule=200000003055249&journee=8)
+- Sam. 28 nov. · Régionale masculine · Division 2 · Poule C · J8 : Proville Basket 77–71 ASG Gauchy (source : https://competitions.ffbb.com/ligues/hdf/competitions/rm2?phase=200000002897555&poule=200000003055249&journee=8)
+- Sam. 28 nov. · Régionale masculine · Division 2 · Poule C · J8 : FC Belleu Basket Ball 91–68 Ostrevent Basket Ball Eaa Monche (source : https://competitions.ffbb.com/ligues/hdf/competitions/rm2?phase=200000002897555&poule=200000003055249&journee=8)
+- Sam. 28 nov. · Pré Nationale masculine · Poule B · J8 : Bc St Nicolas Arras 61–69 Saint-Quentin Basket-Ball 2 (source : https://competitions.ffbb.com/ligues/hdf/competitions/pnm?phase=200000002897554&poule=200000003055244&journee=8)
+- Sam. 28 nov. · Pré Nationale masculine · Poule B · J8 : Gouvieux Basket Oise 87–62 Gricourt Basket (source : https://competitions.ffbb.com/ligues/hdf/competitions/pnm?phase=200000002897554&poule=200000003055244&journee=8)
+- Sam. 28 nov. · Régionale masculine · Division 2 · Poule A · J7 : Basket Sancéo Troyen 130–73 Bcv Verdun (source : https://competitions.ffbb.com/ligues/ges/competitions/rm2?phase=200000002897416&poule=200000003054926&journee=7)
+- Sam. 28 nov. · Régionale masculine · Division 2 · Poule A · J7 : Vitry lès Reims Basket 2 61–75 Villers Semeuse Basket (source : https://competitions.ffbb.com/ligues/ges/competitions/rm2?phase=200000002897416&poule=200000003054926&journee=7)
+- Sam. 28 nov. · Régionale masculine · Division 2 · Poule A · J7 : Entente Chaumontaise AC Basket 62–58 Asc Charny Sur Meuse (source : https://competitions.ffbb.com/ligues/ges/competitions/rm2?phase=200000002897416&poule=200000003054926&journee=7)
+- Sam. 28 nov. · Pré Nationale masculine · Poule A · J7 : Étoile de Charleville-Mézières Basket 2 100–86 Espé Basket Châlons-en-Champagne 2 (source : https://competitions.ffbb.com/ligues/ges/competitions/pnm?phase=200000002897412&poule=200000003054918&journee=7)
+- Sam. 28 nov. · Pré Nationale masculine · Poule A · J7 : Reims Champagne Basket 65–82 Association Cormontreuil Champagne Basket (source : https://competitions.ffbb.com/ligues/ges/competitions/pnm?phase=200000002897412&poule=200000003054918&journee=7)
+- Sam. 28 nov. · Pré Nationale masculine · Poule A · J7 : Éveil Recy Saint-Martin Basket 2 86–82 Amicale des Jeunes de Bétheny (source : https://competitions.ffbb.com/ligues/ges/competitions/pnm?phase=200000002897412&poule=200000003054918&journee=7)
+- Dim. 29 nov. · Pré Régionale féminine · Poule A · J7 : Gricourt Basket (féminines) null–null FC Belleu Basket Ball (féminines) (source : https://scorenco.com/basket/match-fc-belleu-basket-ball-f1-gricourt-basket-f1-1kmtq?e=15404368)
+- Dim. 29 nov. · Pré Nationale féminine · Poule A · J7 : Etoile Sportive Isbergues 87–59 Soissons Cuffies Aisne BB (féminines) (source : https://competitions.ffbb.com/ligues/hdf/competitions/pnf?phase=200000002897344&poule=200000003054685&journee=7)
+- Dim. 29 nov. · Régionale féminine · Division 3 · Poule D · J8 : ESC Tergnier (féminines) 54–70 Bb La Croix St Ouen - 2 (source : https://competitions.ffbb.com/ligues/hdf/competitions/rf3?phase=200000002897551&poule=200000003055228&journee=8)
+- Dim. 29 nov. · Régionale masculine · Division 3 · Poule D · J8 : Gas Chantilly 71–86 ESC Tergnier 2 (source : https://competitions.ffbb.com/ligues/hdf/competitions/rm3?phase=200000002897583&poule=200000003055323&journee=8)
+- Dim. 29 nov. · Régionale masculine · Division 3 · Poule C · J8 : Escaudain Basket Porte Du Hainau 63–51 Gricourt Basket 2 (source : https://competitions.ffbb.com/ligues/hdf/competitions/rm3?phase=200000002897583&poule=200000003055322&journee=8)
+- Dim. 29 nov. · Régionale féminine · Division 2 · Poule D · J8 : ASG Gauchy (féminines) 74–49 Esc Longueau Amiens Msbb (source : https://competitions.ffbb.com/ligues/hdf/competitions/rf2?phase=200000002897538&poule=200000003055202&journee=8)
+- Dim. 29 nov. · Pré Nationale masculine · Poule A · J7 : Energie Troyenne 71–75 Vitry lès Reims Basket (source : https://competitions.ffbb.com/ligues/ges/competitions/pnm?phase=200000002897412&poule=200000003054918&journee=7)
+- Dim. 29 nov. · Nationale féminine 3 · Poule F · J10 : Champagne Basket Féminin 2 44–67 Lambersart B L M - 2 (source : https://competitions.ffbb.com/competitions/nf3?phase=200000002897189&poule=200000003054403&journee=10)
+- Dim. 29 nov. · Régionale féminine · Division 2 · Poule B · J7 : Champagne Basket Féminin 47–60 Us Silvange Basket (source : https://competitions.ffbb.com/ligues/ges/competitions/rf2?phase=200000002897418&poule=200000003054932&journee=7)
+- Dim. 29 nov. · Régionale féminine · Division 2 · Poule B · J7 : Dukes De Fameck 45–56 Vitry lès Reims Basket (féminines) (source : https://competitions.ffbb.com/ligues/ges/competitions/rf2?phase=200000002897418&poule=200000003054932&journee=7)
+
+### Handball
+
+- Sam. 28 nov. · Nationale 1 masculine · Poule 3 · J9 : ANNECY CSAV HANDBALL 33–38 AS ST BRICE (source : https://www.handstbrice.fr/)
+- Sam. 28 nov. · Nationale 2 masculine · Poule 4 · J9 : ENT. ELITE AXONAISE HB 19–27 BILLY MONTIGNY (source : https://www.beloud.com/news/149898919)
+- Dim. 29 nov. · Nationale 3 féminine Hauts-de-France · J7 : HANDBALL CLUB BOUSBECQUE WERVICQ VAL DE LYS SF1 37–26 SAINT QUENTIN HANDBALL (source : https://www.beloud.com/news/149880123)
+- Sam. 28 nov. · Nationale 2 masculine · Poule 3 · J9 : REVEIL DE NOGENT HB 27–33 SMV VERNON - SAINT MARCEL (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-2-masculine-2026-2027-32501/poule-190843/)
+- Sam. 28 nov. · Nationale 3 masculine · Poule 5 · J9 : RC EPERNAY HB 36–44 HAND BALL CLUB GIEN LOIRET (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-3-masculine-2026-2027-32502/poule-190853/)
+- Sam. 28 nov. · Nationale 3 masculine · Poule 5 · J9 : UNION SPORTIVE MUNICIPALE DE MONTARGIS HANDBALL 32–42 AS ST BRICE (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-3-masculine-2026-2027-32502/poule-190853/)
+- Sam. 28 nov. · Prénationale masculine Grand Est · J7 : METZ MAGNY HB 37–30 TAISSY CLUB HANDBALL (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-01-championnat-prenational-masculin-32354/)
+- Sam. 28 nov. · Prénationale masculine Grand Est · J7 : ENT SAVINO CHAPELAIN/US STE MAURE SM PN 29–27 HOCHFELDEN DETTWILLER (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-01-championnat-prenational-masculin-32354/)
+- Sam. 28 nov. · Prénationale masculine Grand Est · J7 : ENT BOGNY-HTE RIVIERES/FUMAY SM PN 39–33 BASSIN MUSSIPONTAIN HANDBALL (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-01-championnat-prenational-masculin-32354/)
+- Dim. 29 nov. · Excellence masculine Grand Est · Poule 1 · J7 : FJEP SLIC CHEVILLON 45–25 VILLERS HANDBALL (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-02-championnat-excellence-masculin-32355/poule-190405/)
+- Sam. 28 nov. · Excellence masculine Grand Est · Poule 1 · J7 : ENTENTE TROYES AUBE CHAMPAGNE HANDBALL 33–38 ROMILLY HB (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-02-championnat-excellence-masculin-32355/poule-190405/)
+- Sam. 28 nov. · Excellence masculine Grand Est · Poule 1 · J7 : LAS VOID-VACON HANDBALL 29–31 HAND SEDAN ARDENNES (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-02-championnat-excellence-masculin-32355/poule-190405/)
+- Dim. 29 nov. · Excellence masculine Grand Est · Poule 1 · J7 : TINQUEUX GUEUX HC 24–25 FJV BAR SUR SEINE (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-02-championnat-excellence-masculin-32355/poule-190405/)
+- Dim. 29 nov. · Honneur masculine Grand Est · Poule 1 · J7 : FJEP SLIC CHEVILLON 40–27 RC EPERNAY HB (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-03-championnat-honneur-masculin-32358/poule-190408/)
+- Dim. 29 nov. · Honneur masculine Grand Est · Poule 1 · J7 : HANDBALL LANGRES 30–31 CHAUMONT HANDBALL (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-03-championnat-honneur-masculin-32358/poule-190408/)
+- Dim. 29 nov. · Honneur masculine Grand Est · Poule 1 · J7 : ASPTT HANDBALL CHALONS EN CHAMPAGNE 29–38 REIMS CHAMPAGNE HANDBALL (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-03-championnat-honneur-masculin-32358/poule-190408/)
+- Sam. 28 nov. · Honneur masculine Grand Est · Poule 1 · J7 : ENT US STE MAURE /SAVINO CHAPELAIN 34–17 TAISSY CLUB HANDBALL (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-03-championnat-honneur-masculin-32358/poule-190408/)
+- Sam. 28 nov. · Honneur masculine Grand Est · Poule 1 · J7 : AS ST BRICE 34–37 ROSIERES ST-JULIEN HB (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-03-championnat-honneur-masculin-32358/poule-190408/)
+- Dim. 29 nov. · Nationale 3 territoriale féminine Grand Est · J7 : REIMS CHAMPAGNE HANDBALL 23–22 FLAVIGNY HANDBALL (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-04-championnat-nationale-3-territoriale-fem-32359/poule-190414/)
+- Dim. 29 nov. · Prénationale féminine Grand Est · Poule 1 · J7 : CHAUMONT HANDBALL 24–30 METZ HANDBALL (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-05-championnat-prenationale-feminine-32360/poule-190415/)
+- Sam. 28 nov. · Prénationale féminine Grand Est · Poule 1 · J7 : ST MIHIEL HBC 27–37 HAND SEDAN ARDENNES (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-05-championnat-prenationale-feminine-32360/poule-190415/)
+- Dim. 29 nov. · Prénationale féminine Grand Est · Poule 1 · J7 : ENT HETTANGE RODEMACK 25–22 ENTENTE EPERN'AY SF PN (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/56-05-championnat-prenationale-feminine-32360/poule-190415/)
+- Dim. 29 nov. · Excellence masculine Hauts-de-France · Poule 2 · J7 : ELITE AXONAISE HANDBALL EXCMR 37–26 CAUDRY H.B.C. (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/excellence-regionale-masculine-32480/poule-190779/)
+- Dim. 29 nov. · Honneur masculine Hauts-de-France · Poule 1 · J7 : HANDBALL CLUB DE BOHAIN 38–23 FOURMIES WIGNEHIES HBC - 1 (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/honneur-regionale-masculine-32483/)
+- Sam. 28 nov. · Honneur masculine Hauts-de-France · Poule 2 · J7 : HB LAFEROIS - 1 28–28 PEVELE HANDBALL CLUB - 2 (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/honneur-regionale-masculine-32483/poule-190789/)
+- Sam. 28 nov. · Honneur masculine Hauts-de-France · Poule 2 · J7 : ELITE AXONAISE HANDBALL PLUS DE 16 ANS MASCULIN - HONNEUR M 30–30 ENTENTE BAILLEUL - NIEPPE (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/honneur-regionale-masculine-32483/poule-190789/)
+- Sam. 28 nov. · Prénationale féminine Hauts-de-France · J7 : HAND BALL CLUB LAONNOIS - 1 30–27 HBC MUNICIPAL ST POLOIS (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/prenationale-feminine-32490/poule-190800/)
+- Dim. 29 nov. · Prénationale féminine Hauts-de-France · J7 : ELITE AXONAISE HANDBALL PLUS DE 16 ANS FEMININ 27–24 CAUDRY H.B.C. (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/prenationale-feminine-32490/poule-190800/)
+- Dim. 29 nov. · Excellence féminine Hauts-de-France · Poule 1 · J7 : HANDBALL CLUB SALOUEL null–null HANDBALL COTTEREZIEN (source : https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/excellence-regionale-feminine-32492/)
 
 ### Volley
 
 - Sam. 28 nov. · Ligue AM · J8 : CHAUMONT VB 52 HAUTE-MARNE 2–3 AS CANNES Volley-Ball (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=AALNV&poule=D1M)
 - Sam. 28 nov. · Ligue BM · J8 : SAINT-QUENTIN Volley 0–3 REIMS Volley 51 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=AALNV&poule=D2M)
+- Dim. 29 nov. · Élite Avenir · Poule A · J7 : ALTERNA STADE POITEVIN VOLLEY BALL 3–1 REIMS VOLLEY 51 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=ABCCS&poule=EAA)
+- Dim. 29 nov. · Élite Avenir · Poule A · J7 : CHAUMONT VOLLEY-BALL 52 1–3 TOURS VOLLEY-BALL (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=ABCCS&poule=EAA)
+- Dim. 29 nov. · Nationale 2 masculine · Poule B · J8 : ACBB 2 3–1 REIMS VOLLEY 51 3 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=ABCCS&poule=2MB)
+- Dim. 29 nov. · Nationale 3 féminine · Poule G · J8 : REIMS VOLLEY 51 1–3 VILLERS COTTERETS VOLLEY-BALL (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=ABCCS&poule=3FG)
 - Sam. 28 nov. · Nationale 3 masculine · Poule C · J8 : VOLLEY CLUB MACONNAIS 3–0 PATRONAGE LAIQUE 010 V.B. (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=ABCCS&poule=3MC)
 - Sam. 28 nov. · Prénationale féminine Grand Est · Poule A · J8 : CAM D'EPINAL 3–2 SAINT-DIE 2 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LILO&poule=PFA)
 - Sam. 28 nov. · Régionale féminine Grand Est · Poule A · J5 : BAM VB 1–3 VANDOEUVRE 5 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LILO&poule=RFA)
 - Sam. 28 nov. · Régionale féminine Grand Est · Poule A · J5 : GRAND NANCY 3 0–3 TROYES (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LILO&poule=RFA)
+- Dim. 29 nov. · Régionale féminine Grand Est · Poule A · J5 : SAINT DIE 3 1–3 VILLERS 2 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LILO&poule=RFA)
+- Dim. 29 nov. · Régionale féminine Grand Est · Poule A · J5 : SAINT DIE 4 3–0 PONT A MOUSSON 3 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LILO&poule=RFA)
 - Sam. 28 nov. · Régionale masculine Grand Est · Poule A · J5 : PLVB TROYES 2 3–0 EPINAL GOLBEY 3 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LILO&poule=RMA)
 - Sam. 28 nov. · Régionale masculine Grand Est · Poule A · J5 : CHAUMONT 4 3–0 FROUARD POMPEY (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LILO&poule=RMA)
 - Sam. 28 nov. · Régionale masculine Grand Est · Poule A · J5 : GRAND NANCY 5 1–3 LUNEVILLE 1 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LILO&poule=RMA)
+- Dim. 29 nov. · Régionale masculine Grand Est · Poule A · J5 : REMIREMONT 2–3 PLVB TROYES 3 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LILO&poule=RMA)
 - Sam. 28 nov. · Prénationale masculine Hauts-de-France · Poule B · J7 : VILLENEUVE D'ASCQ 1 1–3 BEAUVAIS 2 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=PMB)
 - Sam. 28 nov. · Prénationale masculine Hauts-de-France · Poule B · J7 : CAMBRAI 4 3–0 LAON 1 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=PMB)
 - Sam. 28 nov. · Prénationale masculine Hauts-de-France · Poule B · J7 : LYS LEZ LANNOY 1 3–0 AMIENS METTROPOLE 3 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=PMB)
 - Sam. 28 nov. · Prénationale masculine Hauts-de-France · Poule B · J7 : VILLEREAU 1 3–0 BELLAING 2 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=PMB)
+- Dim. 29 nov. · Prénationale masculine Hauts-de-France · Poule B · J7 : SAINT QUENTIN 2 3–1 TINQUEUX 1 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=PMB)
 - Sam. 28 nov. · Régionale 1 masculine Hauts-de-France · Poule C · J7 : ORCHIES 1 3–2 FAMARS 3 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=1MC)
 - Sam. 28 nov. · Régionale 1 masculine Hauts-de-France · Poule C · J7 : CAUDRY 4 3–2 REIMS 5 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=1MC)
 - Sam. 28 nov. · Régionale 1 masculine Hauts-de-France · Poule C · J7 : NOYELLES SOUS LENS 1 0–3 HELESMES 1 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=1MC)
 - Sam. 28 nov. · Régionale 1 masculine Hauts-de-France · Poule C · J7 : LE QUESNOY 1 3–0 AULNOY LEZ VA 2 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=1MC)
+- Dim. 29 nov. · Régionale 1 masculine Hauts-de-France · Poule C · J7 : CAMBRAI 5 3–1 DOUAI 1 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=1MC)
 - Sam. 28 nov. · Régionale 1 masculine Hauts-de-France · Poule D · J7 : AMIENS METROPOLE 4 0–3 RANTIGNY-LIANCOURT 1 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=1MD)
 - Sam. 28 nov. · Régionale 1 masculine Hauts-de-France · Poule D · J7 : BEAUVAIS 3 0–3 CAUDRY 3 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=1MD)
 - Sam. 28 nov. · Régionale 1 masculine Hauts-de-France · Poule D · J7 : VILLERS COTTERETS 1 3–0 LONGUEAU AMIENS 1 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=1MD)
 - Sam. 28 nov. · Régionale 1 masculine Hauts-de-France · Poule D · J7 : REIMS 4 3–1 TINQUEUX 2 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=1MD)
+- Dim. 29 nov. · Régionale 1 masculine Hauts-de-France · Poule D · J7 : COMPIEGNE 1 3–1 CHATEAU THIERRY 1 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=1MD)
 - Sam. 28 nov. · Prénationale féminine Hauts-de-France · Poule B · J7 : VALENCIENNES 3 0–3 MARCQ EN BAROEUL 3 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=PFB)
 - Sam. 28 nov. · Prénationale féminine Hauts-de-France · Poule B · J7 : AULNOY LEZ VA 1 3–0 LONGUEAU AMIENS 2 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=PFB)
 - Sam. 28 nov. · Prénationale féminine Hauts-de-France · Poule B · J7 : MOUVAUX 1 3–0 VAL DE SAMBRE 1 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=PFB)
+- Dim. 29 nov. · Prénationale féminine Hauts-de-France · Poule B · J7 : SAINT ANDRE 1 3–0 FAMARS 1 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=PFB)
+- Dim. 29 nov. · Prénationale féminine Hauts-de-France · Poule B · J7 : TINQUEUX 1 0–3 BEAUVAIS 1 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=PFB)
 - Sam. 28 nov. · Régionale 1 féminine Hauts-de-France · Poule C · J7 : CAUDRY 2 3–0 LA FERE 1 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=1FC)
 - Sam. 28 nov. · Régionale 1 féminine Hauts-de-France · Poule C · J7 : LIEVIN 2 1–3 AMIENS METROPOLE 1 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=1FC)
 - Sam. 28 nov. · Régionale 1 féminine Hauts-de-France · Poule C · J7 : ARRAS 1 3–1 AGNY 1 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=1FC)
+- Dim. 29 nov. · Régionale 1 féminine Hauts-de-France · Poule C · J7 : TINQUEUX 2 1–3 SOISSONS 1 (source : https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LIFL&poule=1FC)
+
+### Rugby
+
+- Dim. 29 nov. · Régionale 1 · Poule 1 · J9 : RC Saint-André-les-Vergers 57–0 R C St Louis (source : https://scorenco.com/rugby/match-rc-st-louis-rug-champagne-st-andre-vergers-1s51m?e=15238230)
+- Dim. 29 nov. · Régionale 1 · Poule 1 · J9 : Association Sportive Des Chemino 26–23 Rethel S Rugby XV (source : https://scorenco.com/rugby/match-association-sportive-des-cheminots-de-strasbourg-rugby-rethel-s-rugby-xv-1wur2?e=15238233)
+- Dim. 29 nov. · Régionale 1 · Poule 1 · J9 : C O Villers Les Nancy 92–17 Écac Rugby Chaumont (source : https://scorenco.com/rugby/match-cos-villers-les-nancy-rugby-ecac-rugby-chaumont-1cdl0?e=15238231)
+- Dim. 29 nov. · Régionale 1 · Poule 1 · J9 : Stade de Reims Rugby 46–35 S A Verdunois (source : https://scorenco.com/rugby/match-sa-verdunois-stade-reims-89pc?e=15238232)
+- Dim. 29 nov. · Régionale 3 · Poule 1 · J8 : Rugby Club Bar Le Duc 83–10 Rethel S Rugby XV 2 (source : https://scorenco.com/rugby/match-rethel-s-rugby-xv-2-rugby-club-bar-le-duc-1x8y6?e=15642963)
+- Dim. 29 nov. · Féminines Régionales à X · Poule 1 · J6 : Harpies 25–0 Club Rugby Aube Champagne Ossey Marigny (féminines) (source : https://scorenco.com/rugby/match-club-rugby-aube-champagne-ossey-marigny-1-feminine-ru-s-hayange-f1-1wb3w?e=15774462)
+- Dim. 29 nov. · Féminines Régionales à X · Poule 2 · J6 : R C Naborien 12–98 Écac Rugby Chaumont (féminines) (source : https://scorenco.com/rugby/match-ecac-rugby-chaumont-f1-rc-naborien-f1-1wb9d?e=15774864)
+- Dim. 29 nov. · Fédérale 3 · Poule 2 · J9 : Rugby Épernay Champagne 61–0 R C Pont A Mousson (source : https://scorenco.com/rugby/match-rc-pont-a-mousson-rugby-epernay-champagne-1s3os?e=15230403)
+- Dim. 29 nov. · Régionale 2 Grand Est · Poule 1 · J2 : RC Naborien 17–24 C Ol Chalonnais (source : https://monclubhouse.ffr.fr/regionales/grand-est/grand-est-regionale-2-championnat-territorial/match/1641217)
+- Dim. 29 nov. · Féminines Régionales à X · Poule 1 · Regionale 1 · J4 : Rugby en Fête Montreuil-aux-Lions (féminines) 68–12 R C Compiegnois (source : https://liguehautsdefrance.ffr.fr/competitions/hauts-de-france-feminines-regionales-a-x-championnat-territorial)
+- Dim. 29 nov. · Régionale 3 · Poule 1 · J8 : R C Amandinois null–null Château-Thierry Rugby Omois (source : https://scorenco.com/rugby/match-chateau-thierry-rugby-omois-cl-rc-amandinois-1x25v?e=15854589)
+- Dim. 29 nov. · Régionale 3 · Poule 1 · J8 : Hayange-Boulay null–null Club Rugby Aube Champagne Ossey Marigny (source : https://scorenco.com/rugby/match-club-rugby-aube-champagne-ossey-marigny-ru-s-hayange-2-1v4p4?e=15642948)
+- Dim. 29 nov. · Féminines Régionales à X · Poule 1 · J6 : C OL Chalonnais (féminines) null–null Arduinnas (source : https://scorenco.com/rugby/match-as-asasp-arros-f1-c-ol-chalonnais-f1-1wb3y?e=15774457)
+- Dim. 29 nov. · Féminines Régionales à X · Poule 2 · J6 : Club Ovalie de Saint-Dizier (féminines) 17–59 H'euses (source : https://liguegrandest.ffr.fr/competitions/grand-est-feminines-regionales-a-x-championnat-territorial)
 
 ### Hockey sur glace
 
@@ -70,173 +192,74 @@
 
 - Sam. 28 nov. · Ligue Élite · J7 : Villeneuve Elite 6–5 Bombardiers d'Épernay (source : https://scorenco.com/roller-hockey/match-bombardiers-d-epernay-villeneuve-la-garenne-n64j?e=15853652)
 - Sam. 28 nov. · Ligue Élite · J7 : Aiglons de Valence 6–5 Diables de Rethel (source : https://scorenco.com/roller-hockey/match-roller-hockey-rethel-ardennes-valence-roller-hockey-les-aiglons-11q7y?e=15853665)
+- Sam. 28 nov. · Nationale 1 M · Groupe 1 · J8 : Rapaces de Reims 8–5 Roller Hockey Maisons-Laffitte (source : https://scorenco.com/roller-hockey/match-les-rapaces-de-reims-maisons-laffitte-11q8l?e=15855838)
 
 ## Agenda
 
-- Dim. 29 nov. 10:30 · Football · Régional 2 féminin · Poule C : AS Sarrey Montigny (féminines) – St Gilles FC (féminines)
-- Dim. 29 nov. 14:30 · Football · Régional 2 féminin · Poule C : JS Vaudoise (féminines) – Romilly Champagne FC (féminines)
-- Dim. 29 nov.  · Football · Régional 2 féminin · Poule C : St André Foot (féminines) – RCS Chapelains (féminines)
-- Dim. 29 nov. 14:30 · Football · Régional 1 · Poule A : FC Bogny – CS Orne Amnéville
-- Dim. 29 nov. 14:30 · Football · Coupe du Grand Est : Marnaval SC – Vitry FC
-- Dim. 29 nov. 14:30 · Football · Coupe du Grand Est : ES Fagnières – St Brice Courcelles
-- Dim. 29 nov. 14:30 · Football · Coupe du Grand Est : Alliance Sud Ouest F. Aubois – US Avize-Grauves
-- Dim. 29 nov. 14:30 · Football · Coupe du Grand Est : FC Nogentais – Rosières OS
-- Dim. 29 nov. 14:30 · Football · Coupe du Grand Est : AS Chartreux – A. L'Etoile Chapelaine
-- Dim. 29 nov. 14:30 · Football · Coupe du Grand Est : CA Villers-Semeuse – Olympique Charleville Prix AM 2
-- Dim. 29 nov. 14:30 · Football · Coupe du Grand Est : USIB Vaux-sur-Blaise – Chaumont FC
-- Dim. 29 nov. 14:30 · Football · Régional 1 féminin : Stade de Reims féminines – AS Nancy Lorraine
-- Dim. 29 nov. 14:30 · Football · Régional 2 féminin · Poule A : Charleville Prix OAM (féminines) – Flize US
-- Dim. 29 nov. 14:30 · Football · Régional 2 féminin · Poule A : Olympique Rémoise – Gueux AS
-- Dim. 29 nov. 14:30 · Football · Régional 2 féminin · Poule B : AS Taissy (féminines) – Reims Bezannes Féminin
-- Dim. 29 nov.  · Football · Régional 2 féminin · Poule B : St Dizier 2MO 2 – Neuvillette Jamin (féminines)
-- Dim. 29 nov. 14:30 · Football · Coupe Hauts-de-France : Laon US – Raismes FC
-- Dim. 29 nov. 14:30 · Football · D1 Ardennes : Olympique Charleville Prix AM 3 – USC Nouvion-sur-Meuse
-- Dim. 29 nov. 14:30 · Football · Coupe du Grand Est : US Eclaron – Épernay Champagne RC
-- Dim. 29 nov. 12:30 · Football · Départemental 1 Haute-Marne : USIB Vaux-sur-Blaise 2 – ECMR
-- Dim. 29 nov. 14:30 · Football · Départemental 1 Haute-Marne : SL de l'Ornel à Chancenay – US Montier-en-Der
-- Dim. 29 nov. 14:30 · Football · Départemental 1 Haute-Marne : SR Neuilly-l'Évéque – CO Langres
-- Dim. 29 nov. 14:30 · Football · Départemental 1 Haute-Marne : Marnaval SC 2 – FC Joinville-Vecqueville
-- Dim. 29 nov. 14:30 · Football · Départemental 1 Haute-Marne : ES Andelot Rimaucourt Bourdons – FC Prez-Bourmont
-- Dim. 29 nov. 14:30 · Football · D1 Ardennes : AS Boulzicourt – FC de Haybes
-- Dim. 29 nov. 14:30 · Football · Coupe du Grand Est : FC Côte des Blancs – Reims Murigny FP
-- Dim. 29 nov. 14:30 · Football · Coupe du Grand Est : AS Tournes Renwez Mazures – ES des Coteaux Sud
-- Dim. 29 nov. 14:30 · Football · Régional 2 féminin · Poule A : CS Sedan Ardennes (féminines) – Bétheny FC (féminines)
-- Sam. 28 nov. 20:15 · Handball · Nationale 1 masculine · Poule 3 · J9 : ANNECY CSAV HANDBALL – AS ST BRICE
-- Sam. 28 nov. 18:30 · Handball · Nationale 2 masculine · Poule 3 · J9 : REVEIL DE NOGENT HB – SMV VERNON - SAINT MARCEL
-- Sam. 28 nov. 20:30 · Handball · Nationale 2 masculine · Poule 4 · J9 : ENT. ELITE AXONAISE HB – BILLY MONTIGNY
-- Sam. 28 nov. 20:30 · Handball · Nationale 3 masculine · Poule 5 · J9 : RC EPERNAY HB – HAND BALL CLUB GIEN LOIRET
-- Sam. 28 nov. 20:00 · Handball · Nationale 3 masculine · Poule 5 · J9 : UNION SPORTIVE MUNICIPALE DE MONTARGIS HANDBALL – AS ST BRICE
-- Dim. 29 nov. 16:00 · Handball · Prénationale masculine Grand Est · J7 : PLOBSHEIM – ENT BURNHAUPT/LYNX
-- Sam. 28 nov. 20:00 · Handball · Prénationale masculine Grand Est · J7 : METZ MAGNY HB – TAISSY CLUB HANDBALL
-- Sam. 28 nov. 21:00 · Handball · Prénationale masculine Grand Est · J7 : ENT SAVINO CHAPELAIN/US STE MAURE SM PN – HOCHFELDEN DETTWILLER
-- Sam. 28 nov. 21:00 · Handball · Prénationale masculine Grand Est · J7 : LINGOLSHEIM – ASCA WITTELSHEIM
-- Sam. 28 nov. 20:30 · Handball · Prénationale masculine Grand Est · J7 : ENT BOGNY-HTE RIVIERES/FUMAY SM PN – BASSIN MUSSIPONTAIN HANDBALL
-- Sam. 28 nov. 18:45 · Handball · Prénationale masculine Grand Est · J7 : FOLSCHVILLER – BISCHOFFSHEIM
 - Sam. 5 déc. 20:00 · Handball · Prénationale masculine Grand Est · J8 : METZ MAGNY HB – PLOBSHEIM
 - Sam. 5 déc. 19:00 · Handball · Prénationale masculine Grand Est · J8 : HOCHFELDEN DETTWILLER – ENT BURNHAUPT/LYNX
 - Sam. 5 déc. 21:00 · Handball · Prénationale masculine Grand Est · J8 : TAISSY CLUB HANDBALL – LINGOLSHEIM
 - Sam. 5 déc. 20:30 · Handball · Prénationale masculine Grand Est · J8 : BASSIN MUSSIPONTAIN HANDBALL – ENT SAVINO CHAPELAIN/US STE MAURE SM PN
 - Dim. 6 déc. 16:00 · Handball · Prénationale masculine Grand Est · J8 : ASCA WITTELSHEIM – FOLSCHVILLER
 - Sam. 5 déc. 20:30 · Handball · Prénationale masculine Grand Est · J8 : BISCHOFFSHEIM – ENT BOGNY-HTE RIVIERES/FUMAY SM PN
-- Dim. 29 nov. 16:00 · Handball · Excellence masculine Grand Est · Poule 1 · J7 : FJEP SLIC CHEVILLON – VILLERS HANDBALL
-- Sam. 28 nov. 20:00 · Handball · Excellence masculine Grand Est · Poule 1 · J7 : ENTENTE TROYES AUBE CHAMPAGNE HANDBALL – ROMILLY HB
-- Sam. 28 nov. 19:30 · Handball · Excellence masculine Grand Est · Poule 1 · J7 : JARVILLE JEUNES HANDBALL – ASPTT BAR LE DUC HANDBALL
-- Sam. 28 nov. 21:00 · Handball · Excellence masculine Grand Est · Poule 1 · J7 : LAS VOID-VACON HANDBALL – HAND SEDAN ARDENNES
-- Dim. 29 nov. 15:30 · Handball · Excellence masculine Grand Est · Poule 1 · J7 : TINQUEUX GUEUX HC – FJV BAR SUR SEINE
-- Sam. 28 nov. 20:30 · Handball · Excellence masculine Grand Est · Poule 1 · J7 : UNION SPORTIVE ARGONNE MEUSE – VAUBECOURT MAISON DES JEUNES
 - Sam. 5 déc. 20:00 · Handball · Excellence masculine Grand Est · Poule 1 · J8 : ENTENTE TROYES AUBE CHAMPAGNE HANDBALL – FJEP SLIC CHEVILLON
 - Sam. 5 déc. 20:30 · Handball · Excellence masculine Grand Est · Poule 1 · J8 : ASPTT BAR LE DUC HANDBALL – VILLERS HANDBALL
 - Sam. 5 déc. 20:30 · Handball · Excellence masculine Grand Est · Poule 1 · J8 : ROMILLY HB – LAS VOID-VACON HANDBALL
 - Sam. 5 déc. 21:00 · Handball · Excellence masculine Grand Est · Poule 1 · J8 : FJV BAR SUR SEINE – JARVILLE JEUNES HANDBALL
 - Dim. 6 déc. 16:00 · Handball · Excellence masculine Grand Est · Poule 1 · J8 : HAND SEDAN ARDENNES – UNION SPORTIVE ARGONNE MEUSE
 - Dim. 6 déc. 16:00 · Handball · Excellence masculine Grand Est · Poule 1 · J8 : VAUBECOURT MAISON DES JEUNES – TINQUEUX GUEUX HC
-- Dim. 29 nov. 14:00 · Handball · Honneur masculine Grand Est · Poule 1 · J7 : FJEP SLIC CHEVILLON – RC EPERNAY HB
-- Dim. 29 nov. 16:00 · Handball · Honneur masculine Grand Est · Poule 1 · J7 : HANDBALL LANGRES – CHAUMONT HANDBALL
-- Dim. 29 nov. 16:00 · Handball · Honneur masculine Grand Est · Poule 1 · J7 : ASPTT HANDBALL CHALONS EN CHAMPAGNE – REIMS CHAMPAGNE HANDBALL
-- Sam. 28 nov. 18:30 · Handball · Honneur masculine Grand Est · Poule 1 · J7 : ENT US STE MAURE /SAVINO CHAPELAIN – TAISSY CLUB HANDBALL
-- Sam. 28 nov. 20:15 · Handball · Honneur masculine Grand Est · Poule 1 · J7 : AS ST BRICE – ROSIERES ST-JULIEN HB
 - Dim. 6 déc. 16:00 · Handball · Honneur masculine Grand Est · Poule 1 · J8 : HANDBALL LANGRES – FJEP SLIC CHEVILLON
 - Sam. 5 déc. 18:30 · Handball · Honneur masculine Grand Est · Poule 1 · J8 : REIMS CHAMPAGNE HANDBALL – RC EPERNAY HB
 - Sam. 5 déc. 20:30 · Handball · Honneur masculine Grand Est · Poule 1 · J8 : CHAUMONT HANDBALL – ENT US STE MAURE /SAVINO CHAPELAIN
 - Sam. 5 déc. 20:00 · Handball · Honneur masculine Grand Est · Poule 1 · J8 : ROSIERES ST-JULIEN HB – ASPTT HANDBALL CHALONS EN CHAMPAGNE
 - Sam. 5 déc. 19:00 · Handball · Honneur masculine Grand Est · Poule 1 · J8 : TAISSY CLUB HANDBALL – HANDBALL CLUB VAL DE MEUSE
-- Dim. 29 nov. 16:00 · Handball · Nationale 3 territoriale féminine Grand Est · J7 : REIMS CHAMPAGNE HANDBALL – FLAVIGNY HANDBALL
 - Sam. 5 déc. 20:00 · Handball · Nationale 3 territoriale féminine Grand Est · J8 : HB MASEVAUX – REIMS CHAMPAGNE HANDBALL
-- Sam. 28 nov. 19:30 · Handball · Prénationale féminine Grand Est · Poule 1 · J7 : WOIPPY HANDBALL – YUTZ HANDBALL
-- Dim. 29 nov. 16:00 · Handball · Prénationale féminine Grand Est · Poule 1 · J7 : CHAUMONT HANDBALL – METZ HANDBALL
-- Sam. 28 nov. 21:00 · Handball · Prénationale féminine Grand Est · Poule 1 · J7 : ST MIHIEL HBC – HAND SEDAN ARDENNES
-- Sam. 28 nov. 20:00 · Handball · Prénationale féminine Grand Est · Poule 1 · J7 : HBC NANCY SLUC – KANFEN
-- Dim. 29 nov. 16:00 · Handball · Prénationale féminine Grand Est · Poule 1 · J7 : ENT HETTANGE RODEMACK – ENTENTE EPERN'AY SF PN
 - Sam. 5 déc. 20:45 · Handball · Prénationale féminine Grand Est · Poule 1 · J8 : METZ HANDBALL – YUTZ HANDBALL
 - Dim. 6 déc. 16:00 · Handball · Prénationale féminine Grand Est · Poule 1 · J8 : P2H HANDBALL – ST MIHIEL HBC
 - Sam. 5 déc. 21:00 · Handball · Prénationale féminine Grand Est · Poule 1 · J8 : KANFEN – CHAUMONT HANDBALL
 - Sam. 5 déc. 21:00 · Handball · Prénationale féminine Grand Est · Poule 1 · J8 : HAND SEDAN ARDENNES – ENT HETTANGE RODEMACK
 - Sam. 5 déc. 21:00 · Handball · Prénationale féminine Grand Est · Poule 1 · J8 : ENTENTE EPERN'AY SF PN – HBC NANCY SLUC
-- Sam. 28 nov. 20:00 · Handball · Excellence féminine Hauts-de-France · Poule 1 · J7 : HBC CREPY EN VALOIS - 2 – EAL / AFSB PLUS DE 16 ANS FEMININ
-- Sam. 28 nov. 21:00 · Handball · Excellence féminine Hauts-de-France · Poule 1 · J7 : PAYS DU CLERMONTOIS HANDBALL – HBC WAMBRECHIES
-- Sam. 28 nov. 18:45 · Handball · Excellence féminine Hauts-de-France · Poule 1 · J7 : AMS HANDBALL ACHICOURT – AILLY SUR SOMME HANDBALL - 2
-- Sam. 28 nov. 20:00 · Handball · Excellence féminine Hauts-de-France · Poule 1 · J7 : OPALE SUD SF REGION – HBC BULLY LES MINES
-- Sam. 28 nov. 19:00 · Handball · Excellence féminine Hauts-de-France · Poule 1 · J7 : AMIENS ESPOIR SAINT MAURICE HANDBALL – ALBERT SPORTS HANDBALL / HBC CORBIE
 - Sam. 5 déc. 18:45 · Handball · Excellence féminine Hauts-de-France · Poule 1 · J8 : HBC WAMBRECHIES – HBC CREPY EN VALOIS - 2
 - Sam. 5 déc. 19:00 · Handball · Excellence féminine Hauts-de-France · Poule 1 · J8 : AILLY SUR SOMME HANDBALL - 2 – EAL / AFSB PLUS DE 16 ANS FEMININ
 - Sam. 5 déc. 19:00 · Handball · Excellence féminine Hauts-de-France · Poule 1 · J8 : PAYS DU CLERMONTOIS HANDBALL – HANDBALL CLUB SALOUEL
 - Sam. 5 déc. 20:45 · Handball · Excellence féminine Hauts-de-France · Poule 1 · J8 : HBC BULLY LES MINES – AMS HANDBALL ACHICOURT
 - Dim. 6 déc. 11:00 · Handball · Excellence féminine Hauts-de-France · Poule 1 · J8 : HANDBALL COTTEREZIEN – AMIENS ESPOIR SAINT MAURICE HANDBALL
 - Sam. 5 déc. 21:00 · Handball · Excellence féminine Hauts-de-France · Poule 1 · J8 : ALBERT SPORTS HANDBALL / HBC CORBIE – OPALE SUD SF REGION
-- Sam. 28 nov. 21:00 · Handball · Excellence féminine Hauts-de-France · Poule 2 · J7 : ENTENTE 90 ALLENNES HOUPLIN – ENTENTE CHEVRIERES - COMPIEGNE PLUS DE 16 ANS FEMININ
-- Sam. 28 nov. 21:00 · Handball · Excellence féminine Hauts-de-France · Poule 2 · J7 : PEVELE HANDBALL CLUB – HBC VIEUX CONDE SF
-- Sam. 28 nov. 19:00 · Handball · Excellence féminine Hauts-de-France · Poule 2 · J7 : HANDBALL CLUB DE VILLERS SAINT PAUL – AMIENS HANDBALL CLUB
-- Sam. 28 nov. 20:30 · Handball · Excellence féminine Hauts-de-France · Poule 2 · J7 : HANDBALL CLUB DE NOEUX LES MINES – MON'S'PORT HANDBALL - 2
 - Sam. 5 déc. 21:00 · Handball · Excellence féminine Hauts-de-France · Poule 2 · J8 : HAND BALL CLUB LAONNOIS - 2 – CLUB SPORTIF MUNICIPAL MESNILOIS
 - Sam. 5 déc. 18:30 · Handball · Excellence féminine Hauts-de-France · Poule 2 · J8 : ENTENTE CHEVRIERES - COMPIEGNE PLUS DE 16 ANS FEMININ – PEVELE HANDBALL CLUB
 - Sam. 5 déc. 18:30 · Handball · Excellence féminine Hauts-de-France · Poule 2 · J8 : HBC VIEUX CONDE SF – HANDBALL CLUB DE NOEUX LES MINES
 - Sam. 5 déc. 18:00 · Handball · Excellence féminine Hauts-de-France · Poule 2 · J8 : MON'S'PORT HANDBALL - 2 – HANDBALL CLUB DE VILLERS SAINT PAUL
-- Sam. 28 nov. 21:00 · Handball · Excellence masculine Hauts-de-France · Poule 2 · J7 : HANDBALL LONGUENESSE MAILLEBOIS – DOUVRIN HBC
-- Dim. 29 nov. 16:00 · Handball · Excellence masculine Hauts-de-France · Poule 2 · J7 : ELITE AXONAISE HANDBALL EXCMR – CAUDRY H.B.C.
-- Dim. 29 nov. 17:00 · Handball · Excellence masculine Hauts-de-France · Poule 2 · J7 : LIBERCOURT HANDBALL CLUB – GRANDE SYNTHE
-- Sam. 28 nov. 20:30 · Handball · Excellence masculine Hauts-de-France · Poule 2 · J7 : HANDBALL HERSIN COUPIGNY - 2 – COMPIEGNE HANDBALL CLUB - 2
 - Sam. 5 déc. 20:45 · Handball · Excellence masculine Hauts-de-France · Poule 2 · J8 : HBC PERENCHIES 1 – HANDBALL LONGUENESSE MAILLEBOIS
 - Dim. 6 déc. 16:30 · Handball · Excellence masculine Hauts-de-France · Poule 2 · J8 : CAUDRY H.B.C. – DOUVRIN HBC
 - Sam. 5 déc. 21:00 · Handball · Excellence masculine Hauts-de-France · Poule 2 · J8 : ENTENTE SUD OISE HANDBALL CLUB SENLIS B – HANDBALL CLUB SALOUEL - 1
 - Sam. 5 déc. 20:00 · Handball · Excellence masculine Hauts-de-France · Poule 2 · J8 : GRANDE SYNTHE – ELITE AXONAISE HANDBALL EXCMR
 - Sam. 5 déc. 21:00 · Handball · Excellence masculine Hauts-de-France · Poule 2 · J8 : SO CALAIS HB - 2 – HANDBALL HERSIN COUPIGNY - 2
 - Dim. 6 déc. 16:00 · Handball · Excellence masculine Hauts-de-France · Poule 2 · J8 : COMPIEGNE HANDBALL CLUB - 2 – LIBERCOURT HANDBALL CLUB
-- Sam. 28 nov. 20:45 · Handball · Honneur masculine Hauts-de-France · Poule 1 · J7 : HANDBALL CLUB GIVENCHY EN GOHELLE - 1 – VALENCIENNES HANDBALL - 2
-- Sam. 28 nov. 18:30 · Handball · Honneur masculine Hauts-de-France · Poule 1 · J7 : RC D'ARRAS HB - 1 – PAYS DU CLERMONTOIS HANDBALL
-- Sam. 28 nov. 21:00 · Handball · Honneur masculine Hauts-de-France · Poule 1 · J7 : CHAMBLY HBC – HANDBALL CLUB SALOUEL - 2
-- Sam. 28 nov. 20:30 · Handball · Honneur masculine Hauts-de-France · Poule 1 · J7 : CAMBRONNE SPORTING CLUB HANDBALL – SAMBRE AVESNOIS HANDBALL
-- Sam. 28 nov. 21:00 · Handball · Honneur masculine Hauts-de-France · Poule 1 · J7 : AILLY SUR SOMME HANDBALL – SPORTING CLUB HAUBOURDIN LOOS SG2
-- Dim. 29 nov. 11:00 · Handball · Honneur masculine Hauts-de-France · Poule 1 · J7 : HANDBALL CLUB DE BOHAIN – FOURMIES WIGNEHIES HBC - 1
 - Sam. 5 déc. 18:30 · Handball · Honneur masculine Hauts-de-France · Poule 1 · J8 : RC D'ARRAS HB - 1 – HANDBALL CLUB GIVENCHY EN GOHELLE - 1
 - Sam. 5 déc. 20:00 · Handball · Honneur masculine Hauts-de-France · Poule 1 · J8 : VALENCIENNES HANDBALL - 2 – HANDBALL CLUB SALOUEL - 2
 - Sam. 5 déc. 21:00 · Handball · Honneur masculine Hauts-de-France · Poule 1 · J8 : PAYS DU CLERMONTOIS HANDBALL – CAMBRONNE SPORTING CLUB HANDBALL
 - Sam. 5 déc. 18:15 · Handball · Honneur masculine Hauts-de-France · Poule 1 · J8 : SPORTING CLUB HAUBOURDIN LOOS SG2 – CHAMBLY HBC
 - Sam. 5 déc. 19:00 · Handball · Honneur masculine Hauts-de-France · Poule 1 · J8 : SAMBRE AVESNOIS HANDBALL – HANDBALL CLUB DE BOHAIN
 - Dim. 6 déc. 16:30 · Handball · Honneur masculine Hauts-de-France · Poule 1 · J8 : FOURMIES WIGNEHIES HBC - 1 – AILLY SUR SOMME HANDBALL
-- Sam. 28 nov. 21:00 · Handball · Honneur masculine Hauts-de-France · Poule 2 · J7 : HB LAFEROIS - 1 – PEVELE HANDBALL CLUB - 2
-- Dim. 29 nov. 15:00 · Handball · Honneur masculine Hauts-de-France · Poule 2 · J7 : HANDBALL BIACHE VALLEE SCARPE - 2 – HBC MUNICIPAL ST POLOIS - 2
-- Sam. 28 nov. 18:30 · Handball · Honneur masculine Hauts-de-France · Poule 2 · J7 : ELITE AXONAISE HANDBALL PLUS DE 16 ANS MASCULIN - HONNEUR M – ENTENTE BAILLEUL - NIEPPE
-- Sam. 28 nov. 20:30 · Handball · Honneur masculine Hauts-de-France · Poule 2 · J7 : NEUVILLE HANDBALL ALN - 1 – AFSB  Vimeu Handball
-- Sam. 28 nov. 20:45 · Handball · Honneur masculine Hauts-de-France · Poule 2 · J7 : HANDBALL CLUB ANZIN SG – HANDBALL HAZEBROUCK 71 - 2
-- Sam. 28 nov. 18:30 · Handball · Honneur masculine Hauts-de-France · Poule 2 · J7 : ASHB CARVIN - 2 – HBC DE WAZIERS
 - Sam. 5 déc. 19:00 · Handball · Honneur masculine Hauts-de-France · Poule 2 · J8 : HANDBALL BIACHE VALLEE SCARPE - 2 – HB LAFEROIS - 1
 - Sam. 5 déc. 20:30 · Handball · Honneur masculine Hauts-de-France · Poule 2 · J8 : ENTENTE BAILLEUL - NIEPPE – PEVELE HANDBALL CLUB - 2
 - Sam. 5 déc. 18:30 · Handball · Honneur masculine Hauts-de-France · Poule 2 · J8 : HBC MUNICIPAL ST POLOIS - 2 – NEUVILLE HANDBALL ALN - 1
 - Dim. 6 déc. 14:30 · Handball · Honneur masculine Hauts-de-France · Poule 2 · J8 : HANDBALL HAZEBROUCK 71 - 2 – ELITE AXONAISE HANDBALL PLUS DE 16 ANS MASCULIN - HONNEUR M
 - Sam. 5 déc. 21:00 · Handball · Honneur masculine Hauts-de-France · Poule 2 · J8 : AFSB  Vimeu Handball – ASHB CARVIN - 2
 - Sam. 5 déc. 19:30 · Handball · Honneur masculine Hauts-de-France · Poule 2 · J8 : HBC DE WAZIERS – HANDBALL CLUB ANZIN SG
-- Dim. 29 nov. 11:30 · Handball · Nationale 3 féminine Hauts-de-France · J7 : HANDBALL CLUB BOUSBECQUE WERVICQ VAL DE LYS SF1 – SAINT QUENTIN HANDBALL
 - Sam. 5 déc. 19:00 · Handball · Nationale 3 féminine Hauts-de-France · J8 : SAINT QUENTIN HANDBALL – MON'S'PORT HANDBALL - 1
-- Dim. 29 nov. 16:00 · Handball · Prénationale féminine Hauts-de-France · J7 : HARNES H.B.C. - 2 – TOURCOING HAND BALL - SF2 - PRENAT F
-- Dim. 29 nov. 14:30 · Handball · Prénationale féminine Hauts-de-France · J7 : CO WATTRELOSIEN HB - 1 – RC D'ARRAS HB
-- Sam. 28 nov. 19:00 · Handball · Prénationale féminine Hauts-de-France · J7 : CHAMBLY HBC – AILLY SUR SOMME HANDBALL - 1
-- Sam. 28 nov. 21:00 · Handball · Prénationale féminine Hauts-de-France · J7 : HAND BALL CLUB LAONNOIS - 1 – HBC MUNICIPAL ST POLOIS
-- Dim. 29 nov. 14:00 · Handball · Prénationale féminine Hauts-de-France · J7 : ELITE AXONAISE HANDBALL PLUS DE 16 ANS FEMININ – CAUDRY H.B.C.
-- Dim. 29 nov. 16:45 · Handball · Prénationale féminine Hauts-de-France · J7 : SPORTING CLUB HAUBOURDIN LOOS SF1 – HANDBALL HAZEBROUCK 71 - 2
 - Dim. 6 déc. 16:00 · Handball · Prénationale féminine Hauts-de-France · J8 : CO WATTRELOSIEN HB - 1 – HARNES H.B.C. - 2
 - Sam. 5 déc. 21:00 · Handball · Prénationale féminine Hauts-de-France · J8 : AILLY SUR SOMME HANDBALL - 1 – TOURCOING HAND BALL - SF2 - PRENAT F
 - Sam. 5 déc. 21:00 · Handball · Prénationale féminine Hauts-de-France · J8 : RC D'ARRAS HB – HAND BALL CLUB LAONNOIS - 1
 - Dim. 6 déc. 14:30 · Handball · Prénationale féminine Hauts-de-France · J8 : CAUDRY H.B.C. – CHAMBLY HBC
 - Dim. 6 déc. 14:30 · Handball · Prénationale féminine Hauts-de-France · J8 : HBC MUNICIPAL ST POLOIS – SPORTING CLUB HAUBOURDIN LOOS SF1
 - Dim. 6 déc. 16:30 · Handball · Prénationale féminine Hauts-de-France · J8 : HANDBALL HAZEBROUCK 71 - 2 – ELITE AXONAISE HANDBALL PLUS DE 16 ANS FEMININ
-- Sam. 28 nov. 20:00 · Roller hockey · Nationale 1 M · Groupe 1 · J8 : Rapaces de Reims – Roller Hockey Maisons-Laffitte
 - Dim. 6 déc. 14:00 · Basket · Pré Régionale féminine · Poule A · J6 : Laon BB (féminines) – Saint-Quentin Basket-Ball (féminines)
 - Dim. 6 déc. 14:15 · Basket · Pré Régionale féminine · Poule A · J6 : Pals Athletic Club Guise (féminines) – ASG Gauchy (féminines) 2
 - Dim. 6 déc. 14:00 · Basket · Pré Régionale féminine · Poule A · J6 : Gricourt Basket (féminines) – Soissons Cuffies Aisne BB (féminines) 2
-- Sam. 28 nov. 20:30 · Basket · Régionale masculine · Division 2 · Poule C · J8 : Pals Athletic Club Guise – Union Sportive De Boves Basket-B
-- Sam. 28 nov. 20:30 · Basket · Régionale masculine · Division 2 · Poule C · J8 : ESC Tergnier – Abc Meru
-- Sam. 28 nov. 20:30 · Basket · Régionale masculine · Division 2 · Poule C · J8 : Proville Basket – ASG Gauchy
-- Sam. 28 nov. 20:30 · Basket · Régionale masculine · Division 2 · Poule C · J8 : FC Belleu Basket Ball – Ostrevent Basket Ball Eaa Monche
-- Sam. 28 nov. 20:30 · Basket · Pré Nationale masculine · Poule B · J8 : Bc St Nicolas Arras – Saint-Quentin Basket-Ball 2
-- Sam. 28 nov. 20:30 · Basket · Pré Nationale masculine · Poule B · J8 : Gouvieux Basket Oise – Gricourt Basket
-- Sam. 28 nov. 20:00 · Basket · Nationale masculine 3 · Poule G · J11 : BC Saint-André-les-Vergers – Schirrhein C.S.C.Sn
-- Sam. 28 nov. 20:00 · Basket · Nationale masculine 3 · Poule G · J11 : Gauloise de Vitry-le-François – AVANT GARDE de la MOTTE VESOUL
-- Sam. 28 nov. 20:30 · Basket · Régionale masculine · Division 2 · Poule A · J7 : Basket Sancéo Troyen – Bcv Verdun
-- Sam. 28 nov. 20:30 · Basket · Régionale masculine · Division 2 · Poule A · J7 : Vitry lès Reims Basket 2 – Villers Semeuse Basket
-- Sam. 28 nov. 20:30 · Basket · Régionale masculine · Division 2 · Poule A · J7 : Entente Chaumontaise AC Basket – Asc Charny Sur Meuse
-- Sam. 28 nov. 20:30 · Basket · Pré Nationale masculine · Poule A · J7 : Étoile de Charleville-Mézières Basket 2 – Espé Basket Châlons-en-Champagne 2
-- Sam. 28 nov. 20:30 · Basket · Pré Nationale masculine · Poule A · J7 : Reims Champagne Basket – Association Cormontreuil Champagne Basket
-- Sam. 28 nov. 20:30 · Basket · Pré Nationale masculine · Poule A · J7 : Éveil Recy Saint-Martin Basket 2 – Amicale des Jeunes de Bétheny
+- Ven. 4 déc. 20:00 · Basket · Nationale masculine 1 · Poule A · J14 : Étoile de Charleville-Mézières Basket – Loon Plage As
+- Sam. 5 déc. 20:00 · Basket · Nationale masculine 2 · Poule D · J12 : Éveil Recy Saint-Martin Basket – Amicale Laïque Lédonienne Jura B
+- Sam. 5 déc. 20:00 · Basket · Nationale masculine 2 · Poule D · J12 : EVEIL RECY SAINT MARTIN BASKET – AMICALE LAÏQUE LÉDONIENNE JURA BASKET (Gymnase Pierre Arnould · Recy)
 - Dim. 6 déc. 15:00 · Football · Ligue 1 · J13 : ESTAC Troyes – Lyon
 - Sam. 5 déc. 20:00 · Football · National 1 · Poule C · J12 : Exempt – ESTAC Troyes 2
 - Sam. 5 déc. 20:00 · Football · National 2 · Poule D · J9 : Versailles – St Quentin O.
@@ -244,13 +267,9 @@
 - Sam. 5 déc. 20:00 · Volley · Ligue AM · J9 : ST NAZAIRE VB ATLANTIQUE – CHAUMONT VB 52 HAUTE-MARNE (Coubertin)
 - Sam. 5 déc. 14:00 · Volley · Ligue BM · J9 : FRANCE AVENIR – SAINT-QUENTIN Volley (Halle J Shaw)
 - Sam. 5 déc. 19:00 · Volley · Ligue BM · J9 : REIMS Volley 51 – CAMBRAI Volley (Jean Armand)
-- Dim. 29 nov. 15:00 · Volley · Élite Avenir · Poule A · J7 : ALTERNA STADE POITEVIN VOLLEY BALL – REIMS VOLLEY 51 (Lawson Body)
-- Dim. 29 nov. 15:00 · Volley · Élite Avenir · Poule A · J7 : CHAUMONT VOLLEY-BALL 52 – TOURS VOLLEY-BALL (Salle Jean Masson)
 - Dim. 6 déc. 14:00 · Volley · Élite Avenir · Poule A · J8 : REIMS VOLLEY 51 – ST NAZAIRE VB ATLANTIQUE (Complexe Rene Tys)
 - Dim. 6 déc. 15:00 · Volley · Élite Avenir · Poule A · J8 : TOURCOING VOLLEY-BALL L.M. – CHAUMONT VOLLEY-BALL 52 (Moutaa Louati)
-- Dim. 29 nov. 16:00 · Volley · Nationale 2 masculine · Poule B · J8 : ACBB 2 – REIMS VOLLEY 51 3 (Couchot)
 - Dim. 6 déc. 16:00 · Volley · Nationale 2 masculine · Poule B · J9 : REIMS VOLLEY 51 3 – PUC VOLLEY-BALL 3 (Complexe Rene Tys)
-- Dim. 29 nov. 14:00 · Volley · Nationale 3 féminine · Poule G · J8 : REIMS VOLLEY 51 – VILLERS COTTERETS VOLLEY-BALL (Saint Thierry)
 - Dim. 6 déc. 13:30 · Volley · Nationale 3 féminine · Poule G · J9 : TREMBLAY ATHLETIQUE CLUB 2 – REIMS VOLLEY 51 (Marcel Cerdan)
 - Dim. 6 déc. 14:00 · Volley · Nationale 3 féminine · Poule G · J9 : VILLERS COTTERETS VOLLEY-BALL – VOLLEY CLUB DE CAMBRAI (Gymnase Plaine De Noüe)
 - Dim. 6 déc. 15:00 · Volley · Nationale 3 masculine · Poule C · J9 : PATRONAGE LAIQUE 010 V.B. – VBC CHALON SUR SAONE 2 (Cosec 2 - Complexe Henri Terré)
@@ -263,44 +282,34 @@
 - Sam. 5 déc. 20:30 · Volley · Prénationale masculine Grand Est · Poule A · J8 : SAINT-DIZIER – MAIZIERES 2 (Gymnase Ortiz)
 - Sam. 5 déc. 20:30 · Volley · Prénationale masculine Grand Est · Poule A · J8 : VANDOEUVRE/NANCY – VILLERS 2 (Gymnase Monplaisir)
 - Dim. 6 déc. 14:30 · Volley · Prénationale masculine Grand Est · Poule A · J8 : PONT-A-MOUSSON – EPINAL/GOLBEY 2 (Centre Des Sports Bernard Guy)
-- Dim. 29 nov. 14:00 · Volley · Régionale féminine Grand Est · Poule A · J5 : SAINT DIE 3 – VILLERS 2 (Gymnase Plinguier)
-- Dim. 29 nov. 16:00 · Volley · Régionale féminine Grand Est · Poule A · J5 : SAINT DIE 4 – PONT A MOUSSON 3 (Gymnase Plinguier)
 - Sam. 5 déc. 18:00 · Volley · Régionale féminine Grand Est · Poule A · J6 : VILLERS 2 – SAINT DIE 4 (Gymnase Chepfer)
 - Sam. 5 déc. 18:30 · Volley · Régionale féminine Grand Est · Poule A · J6 : PONT A MOUSSON 3 – GRAND NANCY 3 (Centre Des Sports Bernard Guy)
 - Sam. 5 déc. 20:30 · Volley · Régionale féminine Grand Est · Poule A · J6 : TROYES – BAM VB (Cosec 2 Andre Pere)
 - Dim. 6 déc. 16:00 · Volley · Régionale féminine Grand Est · Poule A · J6 : VANDOEUVRE 5 – GRAND NANCY 2 (Gymnase Monplaisir)
-- Dim. 29 nov. 14:30 · Volley · Régionale masculine Grand Est · Poule A · J5 : REMIREMONT – PLVB TROYES 3 (Gymnase Tertre)
 - Sam. 5 déc. 18:00 · Volley · Régionale masculine Grand Est · Poule A · J6 : CHAUMONT 4 – PLVB TROYES 2 (Salle Jean Masson)
 - Sam. 5 déc. 20:00 · Volley · Régionale masculine Grand Est · Poule A · J6 : EPINAL GOLBEY 3 – GRAND NANCY 5 (Gymnase Viviani)
 - Sam. 5 déc. 20:30 · Volley · Régionale masculine Grand Est · Poule A · J6 : PLVB TROYES 3 – FROUARD POMPEY (Cosec 2 Andre Pere)
 - Dim. 6 déc. 14:00 · Volley · Régionale masculine Grand Est · Poule A · J6 : LUNEVILLE 2 – REMIREMONT (Gymnase Boulloche)
-- Dim. 29 nov. 16:00 · Volley · Prénationale masculine Hauts-de-France · Poule B · J7 : SAINT QUENTIN 2 – TINQUEUX 1 (Gymnase Pierre Laroche)
 - Sam. 5 déc. 17:00 · Volley · Prénationale masculine Hauts-de-France · Poule B · J8 : VILLENEUVE D'ASCQ 1 – SAINT QUENTIN 2 (Salle Tamise)
 - Sam. 5 déc. 19:00 · Volley · Prénationale masculine Hauts-de-France · Poule B · J8 : BEAUVAIS 2 – LYS LEZ LANNOY 1 (Salle Pierre De Coubertin)
 - Sam. 5 déc. 20:00 · Volley · Prénationale masculine Hauts-de-France · Poule B · J8 : LAON 1 – VILLEREAU 1 (Gymnase Coubertin)
 - Sam. 5 déc. 20:00 · Volley · Prénationale masculine Hauts-de-France · Poule B · J8 : BELLAING 2 – TINQUEUX 1 (Salle Germinal)
 - Dim. 6 déc. 15:00 · Volley · Prénationale masculine Hauts-de-France · Poule B · J8 : AMIENS METTROPOLE 3 – CAMBRAI 4 (Gymnase De La Paix)
-- Dim. 29 nov. 11:00 · Volley · Régionale 1 masculine Hauts-de-France · Poule C · J7 : CAMBRAI 5 – DOUAI 1 (Salle Pasteur)
 - Sam. 5 déc. 18:30 · Volley · Régionale 1 masculine Hauts-de-France · Poule C · J8 : HELESMES 1 – CAUDRY 4 (Salle Jean Degros)
 - Sam. 5 déc. 20:00 · Volley · Régionale 1 masculine Hauts-de-France · Poule C · J8 : AULNOY LEZ VA 2 – NOYELLES SOUS LENS 1 (Gymnase Henri Couvent)
 - Sam. 5 déc. 20:00 · Volley · Régionale 1 masculine Hauts-de-France · Poule C · J8 : DOUAI 1 – FAMARS 3 (Salle Soulary Ces Canivez)
 - Sam. 5 déc. 20:30 · Volley · Régionale 1 masculine Hauts-de-France · Poule C · J8 : LE QUESNOY 1 – ORCHIES 1 (Salle Michel Bernard)
 - Dim. 6 déc. 16:00 · Volley · Régionale 1 masculine Hauts-de-France · Poule C · J8 : REIMS 5 – CAMBRAI 5 (Salle Saint Thierry)
-- Dim. 29 nov. 15:00 · Volley · Régionale 1 masculine Hauts-de-France · Poule D · J7 : COMPIEGNE 1 – CHATEAU THIERRY 1 (Gymnase Ferdinand Bac)
 - Sam. 5 déc. 19:00 · Volley · Régionale 1 masculine Hauts-de-France · Poule D · J8 : VILLERS COTTERETS 1 – REIMS 4 (Gymnase Plaine De Noüe)
 - Sam. 5 déc. 20:00 · Volley · Régionale 1 masculine Hauts-de-France · Poule D · J8 : LONGUEAU AMIENS 1 – BEAUVAIS 3 (Gymnase Pellerin)
 - Sam. 5 déc. 20:00 · Volley · Régionale 1 masculine Hauts-de-France · Poule D · J8 : CAUDRY 3 – AMIENS METROPOLE 4 (Palais Des Sports)
 - Sam. 5 déc. 20:30 · Volley · Régionale 1 masculine Hauts-de-France · Poule D · J8 : CHATEAU THIERRY 1 – TINQUEUX 2 (Salle Anne Marie Colchen)
 - Dim. 6 déc. 14:00 · Volley · Régionale 1 masculine Hauts-de-France · Poule D · J8 : RANTIGNY-LIANCOURT 1 – COMPIEGNE 1 (Salle Municipale)
-- Dim. 29 nov. 16:00 · Volley · Prénationale féminine Hauts-de-France · Poule B · J7 : SAINT ANDRE 1 – FAMARS 1 (Salle Marcel Ducrocq)
-- Dim. 29 nov. 16:00 · Volley · Prénationale féminine Hauts-de-France · Poule B · J7 : TINQUEUX 1 – BEAUVAIS 1 (Gymnase De La Croix Cordier)
 - Sam. 5 déc. 21:00 · Volley · Prénationale féminine Hauts-de-France · Poule B · J8 : VAL DE SAMBRE 1 – AULNOY LEZ VA 1 (Salle Alain Mimoun)
 - Dim. 6 déc. 11:00 · Volley · Prénationale féminine Hauts-de-France · Poule B · J8 : LONGUEAU AMIENS 2 – MARCQ EN BAROEUL 3 (Gymnase Pellerin)
 - Dim. 6 déc. 14:00 · Volley · Prénationale féminine Hauts-de-France · Poule B · J8 : FAMARS 1 – MOUVAUX 1 (Salle Des Sports)
 - Dim. 6 déc. 15:00 · Volley · Prénationale féminine Hauts-de-France · Poule B · J8 : BEAUVAIS 1 – SAINT ANDRE 1 (Salle Pierre De Coubertin)
 - Dim. 6 déc. 16:00 · Volley · Prénationale féminine Hauts-de-France · Poule B · J8 : TINQUEUX 1 – VALENCIENNES 3 (Gymnase De La Croix Cordier)
-- Dim. 29 nov. 14:00 · Volley · Régionale 1 féminine Hauts-de-France · Poule C · J7 : SAINT QUENTIN 1 – VILLERS COTTERETS 2 Forfait Général (Gymnase Pierre Laroche)
-- Dim. 29 nov. 14:00 · Volley · Régionale 1 féminine Hauts-de-France · Poule C · J7 : TINQUEUX 2 – SOISSONS 1 (Gymnase De La Croix Cordier)
 - Sam. 5 déc. 19:00 · Volley · Régionale 1 féminine Hauts-de-France · Poule C · J8 : AGNY 1 – VILLERS COTTERETS 2 Forfait Général (Salle Leo Lagrange)
 - Sam. 5 déc. 20:30 · Volley · Régionale 1 féminine Hauts-de-France · Poule C · J8 : SOISSONS 1 – LIEVIN 2 (Gymnase Lamartine)
 - Sam. 5 déc. 20:30 · Volley · Régionale 1 féminine Hauts-de-France · Poule C · J8 : AMIENS METROPOLE 1 – CAUDRY 2 (Gymnase De La Paix)
@@ -312,30 +321,17 @@
 - Sam. 5 déc. 18:30 · Roller hockey · Nationale 3 M · Groupe 3 · J7 : Ok Roller – Diables de Rethel 2
 - Sam. 5 déc. 20:00 · Roller hockey · Nationale 3 M · Groupe 3 · J7 : Troyes Roller – Strascross
 - Sam. 5 déc. 20:30 · Roller hockey · Coupe de France · J1 : Bombardiers d'Épernay 2 – Diables de Rethel 2
-- Dim. 29 nov. 14:00 · Rugby · Féminines Régionales à X · Poule 1 · Regionale 1 · J4 : Rugby en Fête Montreuil-aux-Lions (féminines) – R C Compiegnois
 - Dim. 6 déc. 14:00 · Rugby · Féminines Régionales à X · Poule 1 · Regionale 1 · J5 : Olympique De Grande Synthe – Rugby en Fête Montreuil-aux-Lions (féminines)
 - Dim. 6 déc. 15:00 · Rugby · Régionale 1 · Poule 1 · J7 : Stade Villeneuvois Lille Metropo – Rugby en Fête Montreuil-aux-Lions
 - Dim. 6 déc. 15:00 · Rugby · Régionale 1 · Poule 1 · J7 : R C Bethunois – RC Laon
-- Dim. 29 nov. 14:30 · Rugby · Régionale 1 · Poule 1 · J9 : RC Saint-André-les-Vergers – R C St Louis
 - Dim. 6 déc. 14:30 · Rugby · Régionale 1 · Poule 1 · J10 : RC Saint-André-les-Vergers – Écac Rugby Chaumont
-- Dim. 29 nov. 14:30 · Rugby · Régionale 1 · Poule 1 · J9 : Association Sportive Des Chemino – Rethel S Rugby XV
 - Dim. 6 déc. 14:30 · Rugby · Régionale 1 · Poule 1 · J10 : Colmar R C – Rethel S Rugby XV
-- Dim. 29 nov. 14:30 · Rugby · Régionale 1 · Poule 1 · J9 : C O Villers Les Nancy – Écac Rugby Chaumont
-- Dim. 29 nov. 14:45 · Rugby · Régionale 1 · Poule 1 · J9 : Stade de Reims Rugby – S A Verdunois
 - Dim. 6 déc. 14:30 · Rugby · Régionale 1 · Poule 1 · J10 : Stade de Reims Rugby – Association Sportive Des Chemino
 - Dim. 6 déc. 15:00 · Rugby · Promotion Régionale 2 · Poule 1 · J7 : Clermont Club Rugby – RC Chaunois
 - Dim. 6 déc. 15:00 · Rugby · Promotion Régionale 2 · Poule 1 · J7 : Racing Club Saint-Quentinois – Crepy / Plessis Lagny M+18
 - Dim. 6 déc. 15:00 · Rugby · Régionale 2 · Poule 1 · J7 : Rugby Club de Thiérache – Ol Marcquois Rugby
-- Dim. 29 nov. 15:00 · Rugby · Régionale 3 · Poule 1 · J8 : R C Amandinois – Château-Thierry Rugby Omois
-- Dim. 29 nov. 14:00 · Rugby · Régionale 3 · Poule 1 · J8 : Hayange-Boulay – Club Rugby Aube Champagne Ossey Marigny
 - Dim. 6 déc. 14:30 · Rugby · Régionale 3 · Poule 1 · J9 : Rc Lunevillois – Club Rugby Aube Champagne Ossey Marigny
-- Dim. 29 nov. 13:00 · Rugby · Régionale 3 · Poule 1 · J8 : Rugby Club Bar Le Duc – Rethel S Rugby XV 2
 - Dim. 6 déc. 14:30 · Rugby · Régionale 3 · Poule 1 · J9 : Rugby Centre Meuse Force 4 – Rethel S Rugby XV 2
-- Dim. 29 nov. 12:00 · Rugby · Féminines Régionales à X · Poule 1 · J6 : Harpies – Club Rugby Aube Champagne Ossey Marigny (féminines)
-- Dim. 29 nov. 14:30 · Rugby · Féminines Régionales à X · Poule 1 · J6 : C OL Chalonnais (féminines) – Arduinnas
-- Dim. 29 nov. 13:00 · Rugby · Féminines Régionales à X · Poule 2 · J6 : R C Naborien – Écac Rugby Chaumont (féminines)
-- Dim. 29 nov. 14:30 · Rugby · Féminines Régionales à X · Poule 2 · J6 : Club Ovalie de Saint-Dizier (féminines) – H'euses
-- Dim. 29 nov. 15:00 · Rugby · Fédérale 3 · Poule 2 · J9 : Rugby Épernay Champagne – R C Pont A Mousson
 - Dim. 6 déc. 14:30 · Rugby · Fédérale 3 · Poule 2 · J10 : Strasbourg Alsace Rugby – Rugby Épernay Champagne
 - Dim. 6 déc. 15:00 · Rugby · Fédérale 2 féminine – Idf/Hdf · Poule 1 · J7 : Stade de Reims Rugby (féminines) – R C Amienois
 - Sam. 5 déc. 20:00 · Basket · Pré Régionale masculine · Poule A · J6 : Club Cantonal Anizien Basket – Grugies Basket-Ball
@@ -344,23 +340,17 @@
 - Ven. 4 déc. 20:30 · Basket · Pré Régionale masculine · Poule A · J6 : Soissons Cuffies Aisne BB – Château-Thierry Basket Ball
 - Dim. 6 déc. 16:00 · Basket · Pré Régionale masculine · Poule A · J6 : FC Belleu Basket Ball 2 – BB Cotterézien
 - Sam. 5 déc. 20:30 · Basket · Pré Régionale féminine · Poule A · J6 : ESC Tergnier (féminines) 2 – FC Belleu Basket Ball (féminines)
-- Dim. 29 nov. 12:30 · Basket · Pré Régionale féminine · Poule A · J7 : Gricourt Basket (féminines) – FC Belleu Basket Ball (féminines)
 - Sam. 5 déc. 20:30 · Basket · Régionale masculine · Division 2 · Poule C · J9 : Pals Athletic Club Guise – ESC Tergnier
 - Sam. 5 déc. 20:30 · Basket · Régionale masculine · Division 2 · Poule C · J9 : Ascc Margny - 2 – ASG Gauchy
 - Sam. 5 déc. 20:30 · Basket · Régionale masculine · Division 2 · Poule C · J9 : Louvroil Asg – FC Belleu Basket Ball
 - Sam. 5 déc. 20:30 · Basket · Pré Nationale masculine · Poule B · J9 : Saint-Quentin Basket-Ball 2 – Gouvieux Basket Oise
 - Sam. 5 déc. 20:30 · Basket · Pré Nationale masculine · Poule B · J9 : Us Crepy En Valois – Gricourt Basket
 - Sam. 5 déc. 18:00 · Basket · Betclic Élite · Poule A · J10 : Saint-Quentin Basket-Ball – Jsf Nanterre - 2
-- Dim. 29 nov. 16:00 · Basket · Pré Nationale féminine · Poule A · J7 : Etoile Sportive Isbergues – Soissons Cuffies Aisne BB (féminines)
 - Dim. 6 déc. 16:00 · Basket · Pré Nationale féminine · Poule A · J8 : Soissons Cuffies Aisne BB (féminines) – Neuville En Ferrain Pp
 - Sam. 5 déc. 18:30 · Basket · Pré Nationale féminine · Poule A · J6 : Schaeffersheim A.S.L.C. – AS Saint-Brice-Courcelles Basket (féminines)
-- Dim. 29 nov. 10:30 · Basket · Régionale féminine · Division 3 · Poule D · J8 : ESC Tergnier (féminines) – Bb La Croix St Ouen - 2
-- Dim. 6 déc. 10:30 · Basket · Régionale féminine · Division 3 · Poule D · J9 : ESC Tergnier (féminines) – Union Sportive De Boves Basket-B
-- Dim. 29 nov. 16:00 · Basket · Régionale masculine · Division 3 · Poule D · J8 : Gas Chantilly – ESC Tergnier 2
 - Dim. 6 déc. 16:00 · Basket · Régionale masculine · Division 3 · Poule D · J9 : ESC Tergnier 2 – Montataire Bb
-- Dim. 29 nov. 16:00 · Basket · Régionale masculine · Division 3 · Poule C · J8 : Escaudain Basket Porte Du Hainau – Gricourt Basket 2
+- Dim. 6 déc. 10:30 · Basket · Régionale féminine · Division 3 · Poule D · J9 : ESC Tergnier (féminines) – Union Sportive De Boves Basket-B
 - Dim. 6 déc. 16:00 · Basket · Régionale masculine · Division 3 · Poule C · J9 : Gricourt Basket 2 – Hasnon Basket
-- Dim. 29 nov. 16:00 · Basket · Régionale féminine · Division 2 · Poule D · J8 : ASG Gauchy (féminines) – Esc Longueau Amiens Msbb
 - Dim. 6 déc. 16:00 · Basket · Régionale féminine · Division 2 · Poule D · J9 : Douai Basket Feminin - 2 – ASG Gauchy (féminines)
 - Sam. 5 déc. 20:00 · Basket · Nationale masculine 3 · Poule G · J12 : W.O.S.B. – BC Saint-André-les-Vergers
 - Sam. 5 déc. 20:00 · Basket · Nationale masculine 3 · Poule G · J12 : Le Mee Sports Melun Val De Seine – Gauloise de Vitry-le-François
@@ -369,23 +359,90 @@
 - Sam. 5 déc. 20:30 · Basket · Régionale masculine · Division 2 · Poule A · J8 : Us Silvange Basket – Entente Chaumontaise AC Basket
 - Sam. 5 déc. 17:15 · Basket · Régionale masculine · Division 2 · Poule A · J8 : Association Cormontreuil Champagne Basket 2 – Vitry lès Reims Basket 2
 - Sam. 5 déc. 20:30 · Basket · Régionale masculine · Division 2 · Poule A · J8 : La Fertonne Fère-Champenoise – Gauloise de Vitry-le-François 2
-- Dim. 29 nov. 15:30 · Basket · Pré Nationale masculine · Poule A · J7 : Energie Troyenne – Vitry lès Reims Basket
 - Sam. 5 déc. 20:30 · Basket · Pré Nationale masculine · Poule A · J8 : Amicale des Jeunes de Bétheny – Energie Troyenne
 - Sam. 5 déc. 20:30 · Basket · Pré Nationale masculine · Poule A · J8 : Entente Gaillarde Muizonnaise – Étoile de Charleville-Mézières Basket 2
 - Sam. 5 déc. 20:30 · Basket · Pré Nationale masculine · Poule A · J8 : Association Cormontreuil Champagne Basket – Metz Bc - 2
 - Sam. 5 déc. 20:30 · Basket · Pré Nationale masculine · Poule A · J8 : Cos Villers Les Nancy – Éveil Recy Saint-Martin Basket 2
 - Sam. 5 déc. 20:30 · Basket · Pré Nationale masculine · Poule A · J8 : Vitry lès Reims Basket – As Haut Du Lievre  Nancy
-- Ven. 4 déc. 20:00 · Basket · Nationale masculine 1 · Poule A · J14 : Étoile de Charleville-Mézières Basket – Loon Plage As
 - Sam. 5 déc. 17:15 · Basket · Nationale féminine 2 · Poule D · J11 : Csmf Paris – Flammes Carolo Basket (féminines) 2
-- Dim. 29 nov. 15:30 · Basket · Nationale féminine 3 · Poule F · J10 : Champagne Basket Féminin 2 – Lambersart B L M - 2
 - Sam. 5 déc. 16:00 · Basket · Nationale féminine 3 · Poule F · J11 : Champagne Basket Féminin 2 – O Sannois St Gratien
-- Dim. 29 nov. 13:15 · Basket · Régionale féminine · Division 2 · Poule B · J7 : Champagne Basket Féminin – Us Silvange Basket
 - Sam. 5 déc. 20:30 · Basket · Régionale féminine · Division 2 · Poule B · J8 : Champagne Basket Féminin – Rombas Oc
-- Dim. 29 nov. 17:30 · Basket · Régionale féminine · Division 2 · Poule B · J7 : Dukes De Fameck – Vitry lès Reims Basket (féminines)
 - Sam. 5 déc. 18:00 · Basket · Régionale féminine · Division 2 · Poule B · J8 : Vitry lès Reims Basket (féminines) – Asp Ste Marie Aux Chenes - 2
-- Sam. 5 déc. 20:00 · Basket · Nationale masculine 2 · Poule D · J12 : Éveil Recy Saint-Martin Basket – Amicale Laïque Lédonienne Jura B
-- Ven. 4 déc. 20:00 · Basket · Nationale masculine 1 · Poule A · J14 : ETOILE DE CHARLEVILLE MEZIERES – LOON PLAGE AS (Guinguette Arena · Charleville-Mézières)
-- Sam. 5 déc. 20:00 · Basket · Nationale masculine 2 · Poule D · J12 : EVEIL RECY SAINT MARTIN BASKET – AMICALE LAÏQUE LÉDONIENNE JURA BASKET (Gymnase Pierre Arnould · Recy)
+- Sam. 5 déc. 20:00 · Basket · Nationale masculine 3 · Poule G · J12 : LE MEE SPORTS MELUN VAL DE SEINE – GAULOISE DE VITRY LE FRANCOIS (Gymnase Albert Camus · Le Mée-sur-Seine)
+- Sam. 5 déc. 20:00 · Basket · Nationale masculine 3 · Poule G · J12 : W.O.S.B. – IE BC SAINT ANDRE LES VERGERS (Salle Sportive Du Centre · Otterswiller)
+- Mer. 2 déc. 19:30 · Football · Coupe du Grand Est · 4e tour : Rosières OS – FC Nogentais (Rosières)
+- Sam. 5 déc. 20:00 · Football · Régional 1 · Poule A : Neuvillette Jamin – Olympique Charleville Prix AM 2
+- Sam. 5 déc. 19:00 · Football · Régional 1 · Poule A : CS Orne Amnéville – Épernay Champagne RC
+- Dim. 6 déc. 14:30 · Football · Régional 1 · Poule A : FC Saint-Méziéry – FC Bogny
+- Dim. 6 déc. 14:30 · Football · Régional 1 · Poule A : ES Villerupt-Thil – Cormontreuil FC
+- Dim. 6 déc. 14:30 · Football · Régional 1 · Poule A : Sedan Ardennes CS – Stade de Reims 2
+- Dim. 6 déc. 14:30 · Football · Régional 1 · Poule A : USAG Uckange – Marnaval SC
+- Dim. 6 déc. 14:30 · Football · Régional 1 Hauts-de-France · Poule A : Soissons IFC – Stade Orchies
+- Dim. 6 déc. 14:30 · Football · Régional 2 · Poule A : Reims FC Christo – Reims Sainte-Anne
+- Dim. 6 déc. 14:30 · Football · Régional 2 · Poule A : ES Fagnières – St Brice Courcelles
+- Dim. 6 déc. 14:30 · Football · Régional 2 · Poule A : CS Veymerange – Reims Murigny FP
+- Dim. 6 déc. 14:30 · Football · Régional 2 · Poule A : Rethel SF – AS Val de l'Aisne
+- Sam. 5 déc. 18:30 · Football · Régional 2 · Poule B : Épernay Champagne RC 2 – US Behonne Longeville
+- Sam. 5 déc. 19:00 · Football · Régional 2 · Poule B : AS Chartreux – Ent. Centre Ornain
+- Dim. 6 déc. 14:30 · Football · Régional 2 · Poule B : US Avize-Grauves – Alliance Sud Ouest F. Aubois
+- Dim. 6 déc. 14:30 · Football · Régional 2 · Poule B : Chaumont FC – Bar-le-Duc FC
+- Dim. 6 déc. 14:30 · Football · Régional 2 · Poule B : FC Côte des Blancs – FC Nogentais
+- Dim. 6 déc. 14:30 · Football · Régional 2 · Poule B : Vitry FC – JS Saint-Julien FC
+- Dim. 6 déc. 14:30 · Football · Régional 1 féminin : St Dizier 2MO – Stade de Reims féminines
+- Dim. 6 déc. 10:00 · Football · Régional 2 féminin · Poule A : Gueux AS – Charleville Prix OAM (féminines)
+- Dim. 6 déc. 11:00 · Football · Régional 2 féminin · Poule B : Reims Bezannes Féminin – St Dizier 2MO 2
+- Dim. 6 déc. 14:00 · Football · Régional 2 féminin · Poule C : St Gilles F.C. – St André Foot
+- Dim. 6 déc. 14:00 · Football · Régional 2 féminin · Poule C : Romilly Champagne FC (féminines) – AS Sarrey Montigny (féminines)
+- Dim. 6 déc.  · Football · Régional 2 féminin · Poule C : Chapelains RCS (féminines) – Vaudoise JS
+- Dim. 6 déc. 14:30 · Football · Départemental 1 Haute-Marne : FC Prez-Bourmont – ECMR
+- Ven. 4 déc. 20:00 · Basket · Elite 2 · J12 : Champagne Basket – Quimper (Châlons-en-Champagne, complexe Coubertin)
+- Sam. 5 déc. 20:00 · Basket · LF2 · J10 : Champagne Basket Féminin – Saint-Amand
+- Sam. 5 déc. 16:00 · Futsal · D2 Futsal · Poule A : Reims Métropole Futsal – Ascali Hainaut Futsal
+- Sam. 5 déc. 20:00 · Water-polo · Nationale 3 Hauts-de-France · Poule A · J4 : FC Laon Water-Polo – Water-Polo Épernay-Champagne
+- Sam. 5 déc. 20:00 · Water-polo · Nationale 3 Hauts-de-France · Poule B · J4 : Olympique Grande-Synthe – St-Quentin Natation
+- Dim. 6 déc. 14:30 · Football · Régional 2 · Poule A : FC Val de l'Orne – CS Sedan 2
+- Dim. 6 déc. 14:30 · Football · Régional 3 · Poule A : CA Villers-Semeuse – Nord Ardennes
+- Dim. 6 déc. 14:30 · Football · Régional 3 · Poule A : US Bazeilles – Villerupt Thil ES 2
+- Dim. 6 déc. 14:30 · Football · Régional 3 · Poule A : Longwy USB – US Les Ayvelles
+- Dim. 6 déc. 14:30 · Football · Régional 3 · Poule A : Olympique Torcy-Sedan – Cheveuges CO
+- Dim. 6 déc. 14:30 · Football · Régional 3 · Poule A : Godbrange Hussig. CS – FC Blagny Carignan
+- Sam. 5 déc. 19:00 · Football · Régional 3 · Poule B : AS Bourg Rocroi – FCF La Neuvillette-Jamin 2
+- Dim. 6 déc. 14:30 · Football · Régional 3 · Poule B : Châlons FCO – Tinqueux Champ. FC
+- Dim. 6 déc. 14:30 · Football · Régional 3 · Poule B : Tournes Ren. Maz. AS – Espérance Rémoise CS
+- Dim. 6 déc. 14:30 · Football · Régional 3 · Poule B : Reims Sainte-Anne 2 – USA Le Chesne
+- Dim. 6 déc. 14:30 · Football · Régional 3 · Poule B : Cormontreuil FC 2 – ES des Coteaux Sud
+- Dim. 6 déc. 15:15 · Football · Régional 3 · Poule B : Bétheny FC – FC Porcien
+- Sam. 5 déc. 19:30 · Football · Régional 3 · Poule C : ES Municipaux de Troyes – AS Pont-Sainte-Marie
+- Dim. 6 déc. 14:30 · Football · Régional 3 · Poule C : FC Nogentais 2 – Rosières OS
+- Dim. 6 déc. 14:30 · Football · Régional 3 · Poule C : Bar Essoyes CFC – Chapelains RCS
+- Dim. 6 déc. 14:30 · Football · Régional 3 · Poule C : Romilly Champagne FC – SC Sézannais
+- Dim. 6 déc. 14:30 · Football · Régional 3 · Poule C : St Martin la VE FC – Fontaine OV FC
+- Dim. 6 déc. 16:00 · Football · Régional 3 · Poule C : A. L'Etoile Chapelaine – ASPTT Châlons
+- Sam. 5 déc. 19:00 · Football · Régional 3 · Poule D : St Geosmois FC – AS Sarrey Montigny
+- Sam. 5 déc. 19:30 · Football · Régional 3 · Poule D : FC de Bologne – Chaumont FC 2
+- Sam. 5 déc. 20:00 · Football · Régional 3 · Poule D : Bar-sur-Aube FC – Stade Chevillonnais
+- Dim. 6 déc. 14:30 · Football · Régional 3 · Poule D : DS Eurville Bienville – US Eclaron
+- Dim. 6 déc. 14:30 · Football · Régional 3 · Poule D : Sorcy Void Vacon Ent – USIB Vaux-sur-Blaise
+- Dim. 6 déc. 10:00 · Football · Régional 2 féminin · Poule A : Flize US – Sedan Ardennes CS (féminines)
+- Dim. 6 déc. 12:30 · Football · Régional 2 féminin · Poule A : Bétheny FC (féminines) – Olympique Rémoise
+- Dim. 6 déc. 14:30 · Football · Régional 2 féminin · Poule B : St Memmie O. – AS Taissy (féminines)
+- Dim. 6 déc. 14:30 · Football · District 1 Marne : St Brice Courcelles 2 – Reims FC Christo 2
+- Dim. 6 déc. 14:30 · Football · District 1 Marne : US Avize-Grauves 2 – ES Witry-lès-Reims
+- Dim. 6 déc. 14:30 · Football · District 1 Marne : FCF La Neuvillette-Jamin 3 – Argonne FC
+- Dim. 6 déc. 14:30 · Football · District 1 Marne : AS Cernay-Berru-Lavannes – Vitry FC 2
+- Dim. 6 déc. 14:30 · Football · District 1 Marne : Gueux AS – Nord Champagne FC
+- Dim. 6 déc. 13:00 · Football · Départemental 1 Aube : UFC Aube – Vaudoise JS
+- Dim. 6 déc. 14:30 · Football · Départemental 1 Aube : FC du Morgendois – AS Chartreux 2
+- Dim. 6 déc. 14:30 · Football · Départemental 1 Aube : Rosières OS 2 – AS Chartreux Port
+- Dim. 6 déc. 14:30 · Football · Départemental 1 Aube : Nogent / Port AS – SAF
+- Dim. 6 déc. 14:30 · Football · Départemental 1 Aube : FC St Mézery 2 – ES Nord Aubois
+- Dim. 6 déc. 14:30 · Football · Départemental 1 Aube : JSFC St Julien 2 – USVD
+- Dim. 6 déc. 14:30 · Football · Départemental 1 Haute-Marne : USIB Vaux-sur-Blaise 2 – SR Neuilly-l'Évéque
+- Dim. 6 déc. 14:30 · Football · Départemental 1 Haute-Marne : US Montier-en-Der – AS Sarrey Montigny 2
+- Sam. 5 déc. 20:30 · Basket · Pré Nationale masculine · Poule A · J8 : Espé Basket Châlons-en-Champagne 2 – Reims Champagne Basket
+- Sam. 5 déc. 18:00 · Basket · Betclic Élite · J10 : Saint-Quentin Basket-Ball – Nanterre 92
+- Ven. 4 déc. 20:00 · Basket · Élite 2 · J12 : Champagne Basket – Quimper
+- Dim. 6 déc. 15:15 · Rugby · Fédérale 2 · Poule 2 · J10 : CR Illkirch-Graffenstaden – Rugby Tango Chalonnais
 
 ## Classements
 
@@ -419,8 +476,28 @@
 10. Colmar Collectif Fut — 3 pts, 6 matchs joués
 11. Tholy-sous-Bois — 3 pts, 7 matchs joués
 
-### Basket · Elite 2 (relevé le 6 nov. sur Sport Club Reims)
+### Basket · Elite 2 (relevé le 30 nov. sur BeBasket (après la J11, trêve))
 
+1. Antibes — 19 pts, 11 matchs joués
+2. Champagne Basket — 19 pts, 11 matchs joués
+3. Orléans — 19 pts, 11 matchs joués
+4. Denain — 18 pts, 11 matchs joués
+5. Nantes — 18 pts, 11 matchs joués
+6. Quimper — 18 pts, 11 matchs joués
+7. Blois — 18 pts, 11 matchs joués
+8. Évreux — 17 pts, 11 matchs joués
+9. Hyères-Toulon — 17 pts, 11 matchs joués
+10. Poitiers — 18 pts, 12 matchs joués
+11. Levallois — 18 pts, 12 matchs joués
+12. Vichy — 16 pts, 11 matchs joués
+13. Caen — 16 pts, 11 matchs joués
+14. Aix-Maurienne — 15 pts, 11 matchs joués
+15. SCABB — 15 pts, 11 matchs joués
+16. Le Havre — 15 pts, 11 matchs joués
+17. Rouen — 15 pts, 11 matchs joués
+18. La Rochelle — 15 pts, 11 matchs joués
+19. Alliance Sport Alsace — 14 pts, 11 matchs joués
+20. Fos Provence — 13 pts, 11 matchs joués
 
 ### Basket · Nationale 2 M (relevé le 6 nov. sur Sport Club Reims)
 
@@ -544,28 +621,28 @@
 4. Gricourt Basket — 2 pts, 2 matchs joués
 5. Pals Athletic Club Guise — 2 pts, 2 matchs joués
 
-### Football · Régional 1 féminin (relevé le 11 nov. sur le site de la Ligue du Grand Est (lgef.fff.fr))
+### Football · Régional 1 féminin (relevé le 30 nov. sur SportCorico)
 
-1. FC Vendenheim — 21 pts, 7 matchs joués
-2. US Azzurri Mulhouse — 19 pts, 8 matchs joués
-3. Stadium Racing Colmar FA — 15 pts, 7 matchs joués
-4. RC Strasbourg Alsace 2 — 14 pts, 7 matchs joués
-5. CS Orne Amnéville — 13 pts, 7 matchs joués
-6. AS Nancy Lorraine — 12 pts, 8 matchs joués
-7. St Dizier 2MO — 11 pts, 8 matchs joués
-8. Stade de Reims féminines — 6 pts, 7 matchs joués
-9. Renaissance S. Magny — 3 pts, 7 matchs joués
-10. FCSR Haguenau — 1 pts, 7 matchs joués
-11. SC Schiltigheim — 0 pts, 7 matchs joués
+1. FC Vendenheim — 27 pts, 9 matchs joués
+2. US Azzurri Mulhouse — 22 pts, 10 matchs joués
+3. Stadium Racing Colmar FA — 18 pts, 9 matchs joués
+4. RC Strasbourg Alsace 2 — 17 pts, 9 matchs joués
+5. CS Orne Amnéville — 16 pts, 9 matchs joués
+6. AS Nancy Lorraine — 15 pts, 9 matchs joués
+7. St Dizier 2MO — 11 pts, 9 matchs joués
+8. RS Magny — 9 pts, 9 matchs joués
+9. FCSR Haguenau — 7 pts, 9 matchs joués
+10. Stade de Reims féminines — 2 pts, 9 matchs joués
+11. SC Schiltigheim — 0 pts, 9 matchs joués
 
-### Football · Régional 2 féminin · Poule A (relevé le 9 nov. sur SportCorico)
+### Football · Régional 2 féminin · Poule A (relevé le 30 nov. sur SportCorico)
 
-1. Charleville Prix OAM (féminines) — 21 pts, 7 matchs joués
-2. Olympique Rémoise — 13 pts, 7 matchs joués
-3. Flize US — 9 pts, 6 matchs joués
-4. Sedan Ardennes CS (féminines) — 7 pts, 5 matchs joués
-5. Bétheny FC (féminines) — 2 pts, 7 matchs joués
-6. Gueux AS — 0 pts, 4 matchs joués
+1. Charleville Prix OAM (féminines) — 27 pts, 9 matchs joués
+2. Olympique Rémoise — 17 pts, 9 matchs joués
+3. Sedan Ardennes CS (féminines) — 14 pts, 9 matchs joués
+4. Flize US — 10 pts, 8 matchs joués
+5. Gueux AS — 4 pts, 8 matchs joués
+6. Bétheny FC (féminines) — 1 pts, 9 matchs joués
 
 ### Football · Régional 2 féminin · Poule B (relevé le 9 nov. sur SportCorico)
 
@@ -575,13 +652,13 @@
 4. St Dizier 2MO 2 — 0 pts, 4 matchs joués
 5. Neuvillette Jamin (féminines) — 0 pts, 0 matchs joués
 
-### Football · Régional 2 féminin · Poule C (relevé le 9 nov. sur SportCorico)
+### Football · Régional 2 féminin · Poule C (relevé le 30 nov. sur SportCorico)
 
-1. Vaudoise JS — 18 pts, 6 matchs joués
-2. Romilly Champagne FC (féminines) — 9 pts, 5 matchs joués
-3. ASM2RA — 5 pts, 6 matchs joués
-4. St Gilles F.C. — 4 pts, 5 matchs joués
-5. St André Foot — 3 pts, 6 matchs joués
+1. Vaudoise JS — 24 pts, 8 matchs joués
+2. Romilly Champagne FC (féminines) — 8 pts, 7 matchs joués
+3. AS Sarrey Montigny (féminines) — 8 pts, 7 matchs joués
+4. St Gilles F.C. — 7 pts, 7 matchs joués
+5. St André Foot — 3 pts, 7 matchs joués
 6. Chapelains RCS (féminines) — 0 pts, 0 matchs joués
 
 ### Football · D3 féminine · Groupe B (relevé le 23 nov. sur statsfootofeminin.fr (J7))
@@ -599,16 +676,16 @@
 11. ESTAC Troyes féminines — 2 pts, 7 matchs joués
 12. Longvic — 1 pts, 7 matchs joués
 
-### Rugby · Régionale 1 Hauts-de-France (relevé le 9 nov. sur Rugby Amateur (après la J4))
+### Rugby · Régionale 1 Hauts-de-France (relevé le 30 nov. sur Rugby Amateur (après la J6))
 
-1. C. Léo Lagrange Armentières — 18 pts, 4 matchs joués
-2. Amical Club de Soissons — 14 pts, 4 matchs joués
-3. RC Compiègnois — 13 pts, 4 matchs joués
-4. RC Béthunois — 10 pts, 4 matchs joués
-5. Stade Villeneuvois Lille Métropole — 9 pts, 4 matchs joués
-6. RC Laon — 6 pts, 4 matchs joués
-7. Le Touquet Étaples Rugby Club — 6 pts, 4 matchs joués
-8. XV Bailleulois — 1 pts, 4 matchs joués
+1. C. Léo Lagrange Armentières — 27 pts, 6 matchs joués
+2. Amical Club de Soissons — 23 pts, 6 matchs joués
+3. RC Compiègnois — 17 pts, 6 matchs joués
+4. RC Béthunois — 16 pts, 6 matchs joués
+5. Stade Villeneuvois Lille Métropole — 11 pts, 6 matchs joués
+6. XV Bailleulois — 9 pts, 6 matchs joués
+7. RC Laon — 7 pts, 6 matchs joués
+8. Le Touquet Étaples RC — 6 pts, 6 matchs joués
 
 ### Rugby · Régionale 3 Hauts-de-France (relevé le 9 nov. sur Rugby Amateur (après la J6))
 
@@ -721,52 +798,52 @@
 4. LE MANS SCM — 11 pts, 6 matchs joués
 5. ASVEL BASKET — 11 pts, 6 matchs joués
 
-### Football · Régional 1 · Poule A (15 nov. 2026 · LiguesDeFoot)
+### Football · Régional 1 · Poule A (relevé le 30 nov. sur SportCorico)
 
-1. CS Sedan — 27 pts, 9 matchs joués
-2. Stade De Reims 2 — 25 pts, 10 matchs joués
-3. Cormontreuil FC — 18 pts, 9 matchs joués
-4. RC Épernay Champagne — 16 pts, 9 matchs joués
-5. Olympique Charleville Prix AM 2 — 13 pts, 9 matchs joués
-6. USAG Uckange — 12 pts, 9 matchs joués
-7. FC Bogny — 11 pts, 9 matchs joués
-8. FCF La Neuvillette-Jamin — 11 pts, 9 matchs joués
-9. ES Villerupt Thil — 10 pts, 9 matchs joués
-10. US Thionville Lusitanos 2 — 10 pts, 10 matchs joués
-11. FC Hettange-Grande — 9 pts, 10 matchs joués
-12. CSO Amneville — 8 pts, 9 matchs joués
-13. Marnaval SC — 7 pts, 9 matchs joués
-14. FC Saint-Méziéry — 5 pts, 10 matchs joués
+1. Sedan Ardennes CS — 30 pts, 10 matchs joués
+2. Stade de Reims 2 — 29 pts, 12 matchs joués
+3. Cormontreuil FC — 24 pts, 11 matchs joués
+4. Neuvillette Jamin — 17 pts, 11 matchs joués
+5. Épernay Champagne RC — 16 pts, 10 matchs joués
+6. USAG Uckange — 16 pts, 11 matchs joués
+7. FC Bogny — 14 pts, 11 matchs joués
+8. Olympique Charleville Prix AM 2 — 13 pts, 11 matchs joués
+9. ES Villerupt-Thil — 11 pts, 10 matchs joués
+10. Marnaval SC — 11 pts, 11 matchs joués
+11. US Thionville Lusitanos 2 — 10 pts, 12 matchs joués
+12. FC Hettange-Grande — 9 pts, 11 matchs joués
+13. FC Saint-Méziéry — 8 pts, 12 matchs joués
+14. CS Orne Amnéville — 8 pts, 11 matchs joués
 
-### Football · Régional 2 · Poule A (15 nov. 2026 · LiguesDeFoot)
+### Football · Régional 2 · Poule A (relevé le 30 nov. sur SportCorico)
 
-1. US Étain-Buzy — 18 pts, 8 matchs joués
-2. AS Saint-Brice Courcelles — 17 pts, 8 matchs joués
-3. Reims Sainte-Anne — 16 pts, 8 matchs joués
-4. CS Veymerange — 14 pts, 7 matchs joués
-5. CS Sedan 2 — 14 pts, 8 matchs joués
-6. Val de l'Orne FC — 10 pts, 7 matchs joués
-7. AS Val de l'Aisne — 10 pts, 8 matchs joués
-8. ES Fagnières — 8 pts, 8 matchs joués
-9. Reims FC Christo — 7 pts, 8 matchs joués
-10. UL Plantières — 5 pts, 7 matchs joués
-11. Reims Murigny FP — 4 pts, 7 matchs joués
-12. Rethel SF — 3 pts, 8 matchs joués
+1. St Brice Courcelles — 23 pts, 10 matchs joués
+2. US Étain-Buzy — 21 pts, 10 matchs joués
+3. Reims Sainte-Anne — 19 pts, 10 matchs joués
+4. CS Veymerange — 18 pts, 9 matchs joués
+5. CS Sedan 2 — 17 pts, 10 matchs joués
+6. ES Fagnières — 11 pts, 10 matchs joués
+7. UL Plantières — 11 pts, 9 matchs joués
+8. AS Val de l'Aisne — 11 pts, 10 matchs joués
+9. FC Val de l'Orne — 10 pts, 9 matchs joués
+10. Reims Murigny FP — 7 pts, 9 matchs joués
+11. Reims FC Christo — 7 pts, 10 matchs joués
+12. Rethel SF — 6 pts, 10 matchs joués
 
-### Football · Régional 2 · Poule B (15 nov. 2026 · LiguesDeFoot)
+### Football · Régional 2 · Poule B (relevé le 30 nov. sur SportCorico)
 
-1. US Avize-Grauves — 19 pts, 7 matchs joués
-2. Ent. Centre Ornain — 17 pts, 7 matchs joués
-3. FC Côte des Blancs — 16 pts, 8 matchs joués
-4. FC Nogentais — 15 pts, 8 matchs joués
-5. US Behonne Longeville — 13 pts, 8 matchs joués
-6. AS Chartreux — 12 pts, 8 matchs joués
-7. Bar-le-Duc FC — 10 pts, 7 matchs joués
-8. Chaumont FC — 10 pts, 8 matchs joués
-9. Alliance Sud Ouest F. Aubois — 6 pts, 8 matchs joués
-10. RC Épernay Champagne 2 — 6 pts, 8 matchs joués
-11. Vitry FC — 5 pts, 7 matchs joués
-12. JS Saint-Julien FC — 0 pts, 8 matchs joués
+1. US Avize-Grauves — 22 pts, 9 matchs joués
+2. FC Nogentais — 21 pts, 10 matchs joués
+3. Ent. Centre Ornain — 20 pts, 9 matchs joués
+4. FC Côte des Blancs — 16 pts, 10 matchs joués
+5. AS Chartreux — 15 pts, 10 matchs joués
+6. Chaumont FC — 13 pts, 10 matchs joués
+7. US Behonne Longeville — 13 pts, 10 matchs joués
+8. Vitry FC — 11 pts, 9 matchs joués
+9. Bar-le-Duc FC — 11 pts, 9 matchs joués
+10. Alliance Sud Ouest F. Aubois — 10 pts, 10 matchs joués
+11. Épernay Champagne RC 2 — 9 pts, 10 matchs joués
+12. JS Saint-Julien FC — 2 pts, 10 matchs joués
 
 ### Football · Régional 3 · Poule A (15 nov. 2026 · LiguesDeFoot)
 
@@ -813,20 +890,20 @@
 11. FC Nogentais 2 — 4 pts, 8 matchs joués
 12. RCS La Chapelle — 1 pts, 8 matchs joués
 
-### Football · Régional 3 · Poule D (15 nov. 2026 · LiguesDeFoot)
+### Football · Régional 3 · Poule D (relevé le 30 nov. sur SportCorico)
 
-1. FC Saints-Geosmes — 22 pts, 8 matchs joués
-2. Ent. Sorcy Void-Vacon — 18 pts, 8 matchs joués
-3. FC Toul — 17 pts, 8 matchs joués
-4. USIB Vaux-sur-Blaise — 15 pts, 8 matchs joués
-5. AS Sarrey Montigny — 12 pts, 8 matchs joués
-6. Stade Chevillonnais — 10 pts, 8 matchs joués
-7. Chaumont FC 2 — 10 pts, 8 matchs joués
-8. AS Treveray — 8 pts, 8 matchs joués
-9. Bar-sur-Aube FC — 7 pts, 8 matchs joués
-10. FC de Bologne — 7 pts, 8 matchs joués
-11. US Eclaron — 7 pts, 8 matchs joués
-12. DS Eurville Bienville — -1 pts, 8 matchs joués
+1. St Geosmois FC — 25 pts, 10 matchs joués
+2. Ent. Sorcy Void-Vacon — 24 pts, 10 matchs joués
+3. FC Toul — 23 pts, 10 matchs joués
+4. AS Sarrey Montigny — 18 pts, 10 matchs joués
+5. USIB Vaux-sur-Blaise — 15 pts, 9 matchs joués
+6. Chaumont FC 2 — 13 pts, 10 matchs joués
+7. Stade Chevillonnais — 13 pts, 9 matchs joués
+8. Bar-sur-Aube FC — 10 pts, 9 matchs joués
+9. AS Treveray — 8 pts, 9 matchs joués
+10. US Eclaron — 7 pts, 10 matchs joués
+11. FC de Bologne — 7 pts, 10 matchs joués
+12. DS Eurville Bienville — -1 pts, 10 matchs joués
 
 ### Football · Régional 1 Hauts-de-France · Poule A (15 nov. 2026 · LiguesDeFoot)
 
@@ -921,20 +998,20 @@
 12. ES Fagnières 2 — 3 pts, 7 matchs joués
 13. Espérance Rémoise CS 2 — 2 pts, 7 matchs joués
 
-### Football · D1 Ardennes (15 nov. 2026 · LiguesDeFoot)
+### Football · D1 Ardennes (relevé le 30 nov. sur SportCorico)
 
-1. USC Nouvion-sur-Meuse — 20 pts, 8 matchs joués
-2. AS Asfeld — 20 pts, 10 matchs joués
-3. Liart/Signy-l'Abbaye FC — 19 pts, 10 matchs joués
-4. Olympique Charleville Prix AM 3 — 18 pts, 9 matchs joués
-5. FC de Haybes — 17 pts, 9 matchs joués
-6. ES Charleville — 12 pts, 10 matchs joués
-7. AS Boulzicourt — 11 pts, 8 matchs joués
-8. SC Vivarois — 11 pts, 9 matchs joués
-9. ASTRM 2 — 10 pts, 9 matchs joués
-10. CA Villers-Semeuse 2 — 9 pts, 9 matchs joués
-11. Buzancy SOS — 7 pts, 10 matchs joués
-12. US Bazeilles 2 — 3 pts, 9 matchs joués
+1. Liart/Signy-l'Abbaye FC — 22 pts, 11 matchs joués
+2. USC Nouvion-sur-Meuse — 21 pts, 9 matchs joués
+3. AS Asfeld — 21 pts, 11 matchs joués
+4. FC de Haybes — 18 pts, 10 matchs joués
+5. Olympique Charleville Prix AM 3 — 17 pts, 10 matchs joués
+6. SC Vivarois — 15 pts, 11 matchs joués
+7. AS Boulzicourt — 14 pts, 9 matchs joués
+8. ES Charleville — 13 pts, 11 matchs joués
+9. Tournes Ren. Maz. AS 2 — 11 pts, 10 matchs joués
+10. CA Villers-Semeuse 2 — 10 pts, 11 matchs joués
+11. Buzancy SOS — 8 pts, 11 matchs joués
+12. US Bazeilles 2 — 2 pts, 10 matchs joués
 
 ### Football · Départemental 1 Aube (15 nov. 2026 · LiguesDeFoot)
 
@@ -951,20 +1028,20 @@
 11. JS Saint-Julien FC 2 — 4 pts, 8 matchs joués
 12. Rosières OS 2 — 1 pts, 7 matchs joués
 
-### Football · Départemental 1 Haute-Marne (15 nov. 2026 · LiguesDeFoot)
+### Football · Départemental 1 Haute-Marne (relevé le 30 nov. sur SportCorico)
 
-1. SL de l'Ornel à Chancenay — 19 pts, 8 matchs joués
-2. FC Joinville-Vecqueville — 18 pts, 8 matchs joués
-3. Marnaval SC 2 — 15 pts, 8 matchs joués
-4. CO Langres — 14 pts, 7 matchs joués
-5. US Montier-en-Der — 14 pts, 8 matchs joués
-6. AS Sarrey Montigny 2 — 10 pts, 8 matchs joués
-7. FC Saints-Geosmes 2 — 9 pts, 7 matchs joués
-8. USIB Vaux-sur-Blaise 2 — 9 pts, 8 matchs joués
-9. ES Andelot Rimaucourt Bourdons — 8 pts, 8 matchs joués
-10. Entente Colombey-Maranville-Rennepont — 6 pts, 7 matchs joués
-11. SR Neuilly-l'Évéque — 6 pts, 8 matchs joués
-12. FC Prez-Bourmont — 1 pts, 7 matchs joués
+1. SL de l'Ornel à Chancenay — 28 pts, 11 matchs joués
+2. Marnaval SC 2 — 24 pts, 11 matchs joués
+3. FC Joinville-Vecqueville — 21 pts, 11 matchs joués
+4. CO Langres — 17 pts, 9 matchs joués
+5. US Montier-en-Der — 15 pts, 10 matchs joués
+6. AS Sarrey Montigny 2 — 13 pts, 9 matchs joués
+7. USIB Vaux-sur-Blaise 2 — 12 pts, 10 matchs joués
+8. St Geosmois FC 2 — 10 pts, 8 matchs joués
+9. ES Andelot Rimaucourt Bourdons — 8 pts, 10 matchs joués
+10. ECMR — 7 pts, 9 matchs joués
+11. SR Neuilly-l'Évéque — 7 pts, 9 matchs joués
+12. FC Prez-Bourmont — 1 pts, 9 matchs joués
 
 ### Football · Départemental 1 Aisne (15 nov. 2026 · LiguesDeFoot)
 
@@ -981,13 +1058,13 @@
 11. US Guignicourt — 3 pts, 7 matchs joués
 12. US Séboncourt — 3 pts, 7 matchs joués
 
-### Basket · Nationale masculine 3 · Poule G (15 nov. 2026 · FFBB)
+### Basket · Nationale masculine 3 · Poule G (29 nov. 2026 · FFBB)
 
-1. W.O.S.B. — 18 pts, 10 matchs joués
-2. IE CTC OZOIR VAL D'EUROPE — 17 pts, 10 matchs joués
-3. EFFORT BASKET MIRECOURT — 17 pts, 10 matchs joués
-4. IE BASKET PARIS 14 — 16 pts, 10 matchs joués
-5. PARIS PANTHERS ASSOCIATION (PPA) — 16 pts, 10 matchs joués
+1. W.O.S.B. — 19 pts, 11 matchs joués
+2. IE BASKET PARIS 14 — 18 pts, 11 matchs joués
+3. PARIS PANTHERS ASSOCIATION (PPA) — 18 pts, 11 matchs joués
+4. EFFORT BASKET MIRECOURT — 18 pts, 11 matchs joués
+5. AS KAYSERSBERG AMMERSCHWIHR BCA — 18 pts, 11 matchs joués
 
 ### Basket · Nationale féminine 3 · Poule F (15 nov. 2026 · FFBB)
 
@@ -997,6 +1074,22 @@
 4. AULNOYE AS 2 — 14 pts, 8 matchs joués
 5. LAMBERSART B L M — 14 pts, 8 matchs joués
 
+### Basket · Nationale masculine 1 · Poule A (29 nov. 2026 · FFBB)
+
+1. LOON PLAGE — 20 pts, 11 matchs joués
+2. SCABB — 20 pts, 11 matchs joués
+3. BOULOGNE-SUR-MER — 19 pts, 11 matchs joués
+4. BERCK — 17 pts, 11 matchs joués
+5. MULHOUSE BASKET AGGLOMERATION — 17 pts, 11 matchs joués
+
+### Basket · Nationale masculine 2 · Poule D (29 nov. 2026 · FFBB)
+
+1. CERGY-PONTOISE BB — 19 pts, 10 matchs joués
+2. ASA SOUFFELWEYERSHEIM — 18 pts, 11 matchs joués
+3. GENNEVILLIERS BASKET CLUB — 17 pts, 10 matchs joués
+4. METZ BC — 17 pts, 12 matchs joués
+5. TREMBLAY ATHLETIQUE CLUB — 16 pts, 10 matchs joués
+
 ### Basket · LF2 (21 nov. 2026 · FFBB)
 
 1. MONACO — 14 pts, 7 matchs joués
@@ -1005,18 +1098,308 @@
 4. MONTBRISON — 12 pts, 7 matchs joués
 5. MONDEVILLE — 12 pts, 7 matchs joués
 
-### Hockey sur glace · Division 2 (relevé le 23 nov. sur hockeyfrance.com (poule A))
+### Football · Ligue 1 (29 nov. 2026 · Foot-National)
 
-1. Hogly — 19 pts, 8 matchs joués
-2. Français Volants — 17 pts, 8 matchs joués
-3. Brest — 16 pts, 8 matchs joués
-4. Gaulois de Châlons-en-Champagne — 14 pts, 7 matchs joués
-5. Évry-Viry — 12 pts, 7 matchs joués
-6. Phénix de Reims — 10 pts, 8 matchs joués
-7. Luxembourg — 10 pts, 8 matchs joués
-8. Orléans — 7 pts, 8 matchs joués
-9. Wasquehal — 5 pts, 7 matchs joués
-10. Courbevoie — 4 pts, 7 matchs joués
+1. Paris SG — 29 pts, 12 matchs joués
+2. Paris FC — 23 pts, 12 matchs joués
+3. Brest — 21 pts, 12 matchs joués
+4. Lille — 21 pts, 12 matchs joués
+5. Lyon — 20 pts, 11 matchs joués
+6. Nice — 20 pts, 12 matchs joués
+7. Marseille — 18 pts, 11 matchs joués
+8. Lens — 17 pts, 12 matchs joués
+9. Monaco — 17 pts, 11 matchs joués
+10. Rennes — 17 pts, 11 matchs joués
+11. Lorient — 16 pts, 12 matchs joués
+12. Toulouse — 14 pts, 11 matchs joués
+13. Le Mans — 14 pts, 12 matchs joués
+14. Strasbourg — 13 pts, 12 matchs joués
+15. Auxerre — 11 pts, 11 matchs joués
+16. ESTAC Troyes — 11 pts, 12 matchs joués
+17. Angers — 8 pts, 12 matchs joués
+18. Le Havre — 2 pts, 12 matchs joués
+
+### Football · Ligue 2 (29 nov. 2026 · Foot-National)
+
+1. Saint-Etienne — 31 pts, 13 matchs joués
+2. Nancy — 28 pts, 13 matchs joués
+3. Montpellier — 24 pts, 13 matchs joués
+4. Stade de Reims — 21 pts, 13 matchs joués
+5. Metz — 20 pts, 13 matchs joués
+6. Pau — 20 pts, 13 matchs joués
+7. Red Star FC — 20 pts, 13 matchs joués
+8. Annecy FC — 19 pts, 13 matchs joués
+9. Dijon — 18 pts, 13 matchs joués
+10. Dunkerque — 18 pts, 13 matchs joués
+11. Rodez — 16 pts, 13 matchs joués
+12. Nantes — 15 pts, 13 matchs joués
+13. Guingamp — 14 pts, 13 matchs joués
+14. Boulogne — 13 pts, 13 matchs joués
+15. Laval — 12 pts, 13 matchs joués
+16. Clermont — 11 pts, 13 matchs joués
+17. Sochaux — 11 pts, 13 matchs joués
+18. Grenoble — 11 pts, 13 matchs joués
+
+### Football · National 1 · Poule C (29 nov. 2026 · Foot-National)
+
+1. Nimes — 22 pts, 11 matchs joués
+2. Union Foot de Touraine — 19 pts, 10 matchs joués
+3. Hauts Lyonnais — 19 pts, 11 matchs joués
+4. Rumilly Vallieres — 19 pts, 10 matchs joués
+5. Toulon — 16 pts, 11 matchs joués
+6. Fréjus St Raphaël — 16 pts, 10 matchs joués
+7. Hyères — 16 pts, 11 matchs joués
+8. ESTAC Troyes 2 — 16 pts, 11 matchs joués
+9. Andrézieux — 14 pts, 11 matchs joués
+10. Saint Priest — 11 pts, 10 matchs joués
+11. Limonest — 11 pts, 10 matchs joués
+12. Lyon La Duchere — 11 pts, 10 matchs joués
+13. Goal FC — 10 pts, 10 matchs joués
+14. Chateauroux — 10 pts, 10 matchs joués
+15. Bourges FC — 8 pts, 10 matchs joués
+16. Canet RFC — 7 pts, 10 matchs joués
+17. Istres — 6 pts, 10 matchs joués
+18. Exempt — 0 pts, 0 matchs joués
+
+### Football · National 2 · Poule D (29 nov. 2026 · Foot-National)
+
+1. Lille — 18 pts, 8 matchs joués
+2. Balagne — 17 pts, 8 matchs joués
+3. Croix — 14 pts, 7 matchs joués
+4. Red Star FC — 14 pts, 8 matchs joués
+5. St Quentin O. — 13 pts, 8 matchs joués
+6. Steenvoorde — 13 pts, 8 matchs joués
+7. St Amand — 11 pts, 8 matchs joués
+8. Versailles — 9 pts, 8 matchs joués
+9. C Chartres — 8 pts, 8 matchs joués
+10. Bastia SC — 8 pts, 8 matchs joués
+11. Oissel — 8 pts, 8 matchs joués
+12. Saint Ouen Aumone — 7 pts, 8 matchs joués
+13. Vimy — 7 pts, 7 matchs joués
+14. Deauville-Trouville — 6 pts, 8 matchs joués
+
+### Football · National 2 · Poule E (29 nov. 2026 · Foot-National)
+
+1. APM Metz — 18 pts, 7 matchs joués
+2. Neuilly Marne — 15 pts, 7 matchs joués
+3. Nancy — 13 pts, 7 matchs joués
+4. Strasbourg — 13 pts, 7 matchs joués
+5. Ivry — 10 pts, 7 matchs joués
+6. Aubervilliers — 9 pts, 7 matchs joués
+7. Torcy — 9 pts, 7 matchs joués
+8. Belfort — 9 pts, 7 matchs joués
+9. Mulhouse — 9 pts, 7 matchs joués
+10. Metz — 7 pts, 7 matchs joués
+11. Charleville Prix OAM — 7 pts, 7 matchs joués
+12. Drancy — 7 pts, 7 matchs joués
+13. Sochaux — 5 pts, 7 matchs joués
+14. Thaon — 3 pts, 7 matchs joués
+
+### Volley · Ligue AM (29 nov. 2026 · FFVolley)
+
+1. AS CANNES Volley-Ball — 19 pts, 8 matchs joués
+2. TOURS Volley-Ball — 19 pts, 8 matchs joués
+3. SPACER'S TOULOUSE Volley-Ball — 19 pts, 8 matchs joués
+4. NICE Volley-Ball — 19 pts, 8 matchs joués
+5. SAEMS TOURCOING VB LILLE METROPOLE — 18 pts, 8 matchs joués
+6. CHAUMONT VB 52 HAUTE-MARNE — 15 pts, 8 matchs joués
+7. ALTERNA STADE POITEVIN VB — 15 pts, 8 matchs joués
+8. ST NAZAIRE VB ATLANTIQUE — 11 pts, 8 matchs joués
+9. MONTPELLIER HERAULT SCV — 7 pts, 8 matchs joués
+10. PARIS Volley — 7 pts, 8 matchs joués
+11. ROYAN ATLANTIQUE Volley-Ball — 6 pts, 8 matchs joués
+12. PLESSIS-ROBINSON Volley-Ball — 5 pts, 8 matchs joués
+13. NARBONNE Volley — 4 pts, 8 matchs joués
+14. ARAGO DE SETE — 4 pts, 8 matchs joués
+
+### Volley · Ligue BM (29 nov. 2026 · FFVolley)
+
+1. REIMS Volley 51 — 19 pts, 8 matchs joués
+2. FREJUS VAR Volley — 19 pts, 8 matchs joués
+3. MARTIGUES Volley-Ball — 18 pts, 8 matchs joués
+4. SAINT-QUENTIN Volley — 14 pts, 8 matchs joués
+5. RENNES Etudiants Club VB — 14 pts, 8 matchs joués
+6. GRAND NANCY Volley-Ball — 13 pts, 8 matchs joués
+7. VBC CHALON-SUR-SAÔNE — 11 pts, 8 matchs joués
+8. Gazelec F.C. AJACCIO — 10 pts, 8 matchs joués
+9. CAMBRAI Volley — 7 pts, 8 matchs joués
+10. AS ILLACAISE VB — 7 pts, 8 matchs joués
+11. HARNES Volley-Ball — 4 pts, 8 matchs joués
+12. FRANCE AVENIR — 2 pts, 8 matchs joués
+
+### Volley · Élite Avenir · Poule A (29 nov. 2026 · FFVolley)
+
+1. PUC VOLLEY-BALL — 17 pts, 7 matchs joués
+2. TOURS VOLLEY-BALL — 17 pts, 8 matchs joués
+3. TOURCOING VOLLEY-BALL L.M. — 14 pts, 7 matchs joués
+4. RENNES ETUDIANTS CLUB — 14 pts, 7 matchs joués
+5. ALTERNA STADE POITEVIN VOLLEY BALL — 12 pts, 7 matchs joués
+6. PLESSIS-ROBINSON VOLLEY-BALL — 11 pts, 6 matchs joués
+7. CHAUMONT VOLLEY-BALL 52 — 7 pts, 6 matchs joués
+8. ST NAZAIRE VB ATLANTIQUE — 6 pts, 6 matchs joués
+9. REIMS VOLLEY 51 — 6 pts, 7 matchs joués
+10. VOLLEY CLUB DE CAMBRAI — 4 pts, 6 matchs joués
+11. GRAND NANCY VOLLEY-BALL — 3 pts, 7 matchs joués
+
+### Volley · Nationale 2 masculine · Poule B (29 nov. 2026 · FFVolley)
+
+1. EPINAL GOLBEY VOLLEY-BALL (EGVB) — 24 pts, 8 matchs joués
+2. VOLLEY-CLUB CREUTZWALD — 17 pts, 8 matchs joués
+3. PUC VOLLEY-BALL 3 — 15 pts, 8 matchs joués
+4. VINCENNES VOLLEY CLUB — 15 pts, 8 matchs joués
+5. VIE AU GRAND AIR DE ST MAUR — 14 pts, 8 matchs joués
+6. PARIS AMICALE CAMOU — 13 pts, 8 matchs joués
+7. PARIS VOLLEY CLUB — 13 pts, 8 matchs joués
+8. ACBB 2 — 11 pts, 8 matchs joués
+9. REIMS VOLLEY 51 3 — 8 pts, 8 matchs joués
+10. VB SENNECEY LE GRAND CANTON — 6 pts, 8 matchs joués
+11. AL CAUDRY VOLLEY-BALL 2 — 4 pts, 8 matchs joués
+12. CLUB ESPACE SPORTIF DE SUCY — 4 pts, 8 matchs joués
+
+### Volley · Nationale 3 féminine · Poule G (29 nov. 2026 · FFVolley)
+
+1. SPORTING CLUB NORD PARISIEN — 22 pts, 8 matchs joués
+2. GRAND NANCY VOLLEY-BALL — 20 pts, 8 matchs joués
+3. ACBB — 20 pts, 8 matchs joués
+4. VOLLEY-BALL LA ROCHETTE — 19 pts, 8 matchs joués
+5. US LOGNES VOLLEY-BALL — 16 pts, 8 matchs joués
+6. TREMBLAY ATHLETIQUE CLUB 2 — 15 pts, 8 matchs joués
+7. SPORTING CLUB PARIS VOLLEY — 9 pts, 8 matchs joués
+8. LEVALLOIS SPORTING CLUB — 9 pts, 8 matchs joués
+9. VILLERS COTTERETS VOLLEY-BALL — 6 pts, 8 matchs joués
+10. VOLLEY CLUB DE CAMBRAI — 5 pts, 8 matchs joués
+11. REIMS VOLLEY 51 — 2 pts, 8 matchs joués
+12. USM MALAKOFF — 1 pts, 8 matchs joués
+
+### Volley · Nationale 3 masculine · Poule C (29 nov. 2026 · FFVolley)
+
+1. PORTES DE L'ESSONNE VOLLEY-BALL — 24 pts, 8 matchs joués
+2. ANTONY VOLLEY — 24 pts, 8 matchs joués
+3. UNION SPORTIVE DE VILLEJUIF — 20 pts, 8 matchs joués
+4. VOLLEY CLUB CHENOVE — 17 pts, 8 matchs joués
+5. VBC CHALON SUR SAONE 2 — 12 pts, 8 matchs joués
+6. VOLLEY CLUB MACONNAIS — 11 pts, 8 matchs joués
+7. ENTENTE V.B.C. RILLIEUX — 7 pts, 8 matchs joués
+8. CLUB SPOR. FONTAINE LES DIJON — 6 pts, 8 matchs joués
+9. RIOM VOLLEY-BALL — 6 pts, 8 matchs joués
+10. CERCLE JULES FERRY FLEURY — 6 pts, 7 matchs joués
+11. U.S.ORLEANS VOLLEY-BALL — 5 pts, 6 matchs joués
+12. PATRONAGE LAIQUE 010 V.B. — 0 pts, 7 matchs joués
+
+### Volley · Prénationale féminine Grand Est · Poule A (29 nov. 2026 · FFVolley)
+
+1. CAM D'EPINAL — 22 pts, 8 matchs joués
+2. METZ VOLLEY-BALL — 19 pts, 7 matchs joués
+3. TERVILLE/FLORANGE 3 — 16 pts, 7 matchs joués
+4. SAINT-DIE 2 — 15 pts, 8 matchs joués
+5. ASVB YUTZ THIONVILLE — 11 pts, 7 matchs joués
+6. VILLERS — 8 pts, 7 matchs joués
+7. VANDOEUVRE/NANCY 4 — 7 pts, 7 matchs joués
+8. PONT-A-MOUSSON 2 — 6 pts, 7 matchs joués
+9. LUNEVILLE — 4 pts, 7 matchs joués
+10. CHAUMONT — 0 pts, 7 matchs joués
+
+### Volley · Prénationale masculine Grand Est · Poule A (29 nov. 2026 · FFVolley)
+
+1. YUTZ/THIONVILLE 2 — 21 pts, 7 matchs joués
+2. MAIZIERES 2 — 18 pts, 7 matchs joués
+3. SAINT-DIZIER — 16 pts, 7 matchs joués
+4. GRAND NANCY 4 — 13 pts, 7 matchs joués
+5. VILLERS 2 — 11 pts, 7 matchs joués
+6. REMIREMONT — 8 pts, 7 matchs joués
+7. CHAUMONT 3 — 6 pts, 7 matchs joués
+8. VANDOEUVRE/NANCY — 5 pts, 7 matchs joués
+9. EPINAL/GOLBEY 2 — 4 pts, 7 matchs joués
+10. PONT-A-MOUSSON — 3 pts, 7 matchs joués
+
+### Volley · Régionale féminine Grand Est · Poule A (29 nov. 2026 · FFVolley)
+
+1. TROYES — 15 pts, 5 matchs joués
+2. SAINT DIE 4 — 11 pts, 5 matchs joués
+3. VANDOEUVRE 5 — 11 pts, 5 matchs joués
+4. GRAND NANCY 2 — 9 pts, 4 matchs joués
+5. PONT A MOUSSON 3 — 3 pts, 4 matchs joués
+6. BAM VB — 3 pts, 4 matchs joués
+7. SAINT DIE 3 — 3 pts, 5 matchs joués
+8. VILLERS 2 — 1 pts, 4 matchs joués
+9. GRAND NANCY 3 — -1 pts, 4 matchs joués
+
+### Volley · Régionale masculine Grand Est · Poule A (29 nov. 2026 · FFVolley)
+
+1. PLVB TROYES 2 — 14 pts, 5 matchs joués
+2. CHAUMONT 4 — 12 pts, 4 matchs joués
+3. LUNEVILLE 1 — 10 pts, 5 matchs joués
+4. GRAND NANCY 5 — 9 pts, 5 matchs joués
+5. FROUARD POMPEY — 6 pts, 4 matchs joués
+6. EPINAL GOLBEY 3 — 6 pts, 5 matchs joués
+7. PLVB TROYES 3 — 2 pts, 4 matchs joués
+8. REMIREMONT — 1 pts, 4 matchs joués
+9. LUNEVILLE 2 — 0 pts, 4 matchs joués
+
+### Volley · Prénationale masculine Hauts-de-France · Poule B (29 nov. 2026 · FFVolley)
+
+1. LYS LEZ LANNOY 1 — 21 pts, 7 matchs joués
+2. VILLEREAU 1 — 17 pts, 7 matchs joués
+3. BEAUVAIS 2 — 16 pts, 7 matchs joués
+4. AMIENS METTROPOLE 3 — 14 pts, 7 matchs joués
+5. CAMBRAI 4 — 11 pts, 7 matchs joués
+6. BELLAING 2 — 9 pts, 7 matchs joués
+7. VILLENEUVE D'ASCQ 1 — 8 pts, 7 matchs joués
+8. SAINT QUENTIN 2 — 4 pts, 7 matchs joués
+9. TINQUEUX 1 — 3 pts, 7 matchs joués
+10. LAON 1 — 2 pts, 7 matchs joués
+
+### Volley · Régionale 1 masculine Hauts-de-France · Poule C (29 nov. 2026 · FFVolley)
+
+1. REIMS 5 — 19 pts, 7 matchs joués
+2. ORCHIES 1 — 16 pts, 7 matchs joués
+3. CAMBRAI 5 — 14 pts, 6 matchs joués
+4. HELESMES 1 — 14 pts, 7 matchs joués
+5. CAUDRY 4 — 12 pts, 7 matchs joués
+6. DOUAI 1 — 11 pts, 7 matchs joués
+7. FAMARS 3 — 10 pts, 6 matchs joués
+8. LE QUESNOY 1 — 5 pts, 7 matchs joués
+9. AULNOY LEZ VA 2 — 1 pts, 7 matchs joués
+10. NOYELLES SOUS LENS 1 — 0 pts, 7 matchs joués
+
+### Volley · Régionale 1 masculine Hauts-de-France · Poule D (29 nov. 2026 · FFVolley)
+
+1. VILLERS COTTERETS 1 — 20 pts, 7 matchs joués
+2. CAUDRY 3 — 18 pts, 7 matchs joués
+3. COMPIEGNE 1 — 14 pts, 7 matchs joués
+4. RANTIGNY-LIANCOURT 1 — 13 pts, 7 matchs joués
+5. BEAUVAIS 3 — 11 pts, 6 matchs joués
+6. REIMS 4 — 9 pts, 7 matchs joués
+7. LONGUEAU AMIENS 1 — 8 pts, 7 matchs joués
+8. AMIENS METROPOLE 4 — 6 pts, 6 matchs joués
+9. CHATEAU THIERRY 1 — 2 pts, 7 matchs joués
+10. TINQUEUX 2 — 1 pts, 7 matchs joués
+
+### Volley · Prénationale féminine Hauts-de-France · Poule B (29 nov. 2026 · FFVolley)
+
+1. BEAUVAIS 1 — 21 pts, 7 matchs joués
+2. MARCQ EN BAROEUL 3 — 18 pts, 7 matchs joués
+3. SAINT ANDRE 1 — 17 pts, 7 matchs joués
+4. MOUVAUX 1 — 15 pts, 7 matchs joués
+5. AULNOY LEZ VA 1 — 10 pts, 7 matchs joués
+6. FAMARS 1 — 7 pts, 6 matchs joués
+7. TINQUEUX 1 — 5 pts, 7 matchs joués
+8. VALENCIENNES 3 — 3 pts, 6 matchs joués
+9. VAL DE SAMBRE 1 — 3 pts, 7 matchs joués
+10. LONGUEAU AMIENS 2 — 3 pts, 7 matchs joués
+
+### Volley · Régionale 1 féminine Hauts-de-France · Poule C (29 nov. 2026 · FFVolley)
+
+1. ARRAS 1 — 18 pts, 6 matchs joués
+2. AMIENS METROPOLE 1 — 17 pts, 6 matchs joués
+3. SOISSONS 1 — 13 pts, 6 matchs joués
+4. LIEVIN 2 — 10 pts, 6 matchs joués
+5. TINQUEUX 2 — 6 pts, 6 matchs joués
+6. AGNY 1 — 6 pts, 7 matchs joués
+7. CAUDRY 2 — 5 pts, 5 matchs joués
+8. LA FERE 1 — 5 pts, 7 matchs joués
+9. SAINT QUENTIN 1 — 1 pts, 5 matchs joués
+10. VILLERS COTTERETS 2 Forfait Général — 0 pts, 0 matchs joués
 
 ### Handball · Nationale 1 féminine · Poule 3 (28 nov. 2026 · FFHandball)
 
@@ -1285,324 +1668,18 @@
 11. HANDBALL HAZEBROUCK 71 - 2 — 6 pts, 6 matchs joués
 12. TOURCOING HAND BALL - SF2 - PRENAT F — 5 pts, 6 matchs joués
 
-### Football · Ligue 1 (29 nov. 2026 · Foot-National)
+### Hockey sur glace · Division 2 (relevé le 30 nov. sur hockeyfrance.com (poule A))
 
-1. Paris SG — 29 pts, 12 matchs joués
-2. Paris FC — 23 pts, 12 matchs joués
-3. Brest — 21 pts, 12 matchs joués
-4. Lille — 21 pts, 12 matchs joués
-5. Lyon — 20 pts, 11 matchs joués
-6. Nice — 20 pts, 12 matchs joués
-7. Marseille — 18 pts, 11 matchs joués
-8. Lens — 17 pts, 12 matchs joués
-9. Monaco — 17 pts, 11 matchs joués
-10. Rennes — 17 pts, 11 matchs joués
-11. Lorient — 16 pts, 12 matchs joués
-12. Toulouse — 14 pts, 11 matchs joués
-13. Le Mans — 14 pts, 12 matchs joués
-14. Strasbourg — 13 pts, 12 matchs joués
-15. Auxerre — 11 pts, 11 matchs joués
-16. ESTAC Troyes — 11 pts, 12 matchs joués
-17. Angers — 8 pts, 12 matchs joués
-18. Le Havre — 2 pts, 12 matchs joués
-
-### Football · Ligue 2 (29 nov. 2026 · Foot-National)
-
-1. Saint-Etienne — 31 pts, 13 matchs joués
-2. Nancy — 28 pts, 13 matchs joués
-3. Montpellier — 24 pts, 13 matchs joués
-4. Stade de Reims — 21 pts, 13 matchs joués
-5. Metz — 20 pts, 13 matchs joués
-6. Pau — 20 pts, 13 matchs joués
-7. Red Star FC — 20 pts, 13 matchs joués
-8. Annecy FC — 19 pts, 13 matchs joués
-9. Dijon — 18 pts, 13 matchs joués
-10. Dunkerque — 18 pts, 13 matchs joués
-11. Rodez — 16 pts, 13 matchs joués
-12. Nantes — 15 pts, 13 matchs joués
-13. Guingamp — 14 pts, 13 matchs joués
-14. Boulogne — 13 pts, 13 matchs joués
-15. Laval — 12 pts, 13 matchs joués
-16. Clermont — 11 pts, 13 matchs joués
-17. Sochaux — 11 pts, 13 matchs joués
-18. Grenoble — 11 pts, 13 matchs joués
-
-### Football · National 1 · Poule C (29 nov. 2026 · Foot-National)
-
-1. Nimes — 22 pts, 11 matchs joués
-2. Union Foot de Touraine — 19 pts, 10 matchs joués
-3. Hauts Lyonnais — 19 pts, 11 matchs joués
-4. Rumilly Vallieres — 19 pts, 10 matchs joués
-5. Toulon — 16 pts, 11 matchs joués
-6. Fréjus St Raphaël — 16 pts, 10 matchs joués
-7. Hyères — 16 pts, 11 matchs joués
-8. ESTAC Troyes 2 — 16 pts, 11 matchs joués
-9. Andrézieux — 14 pts, 11 matchs joués
-10. Saint Priest — 11 pts, 10 matchs joués
-11. Limonest — 11 pts, 10 matchs joués
-12. Lyon La Duchere — 11 pts, 10 matchs joués
-13. Goal FC — 10 pts, 10 matchs joués
-14. Chateauroux — 10 pts, 10 matchs joués
-15. Bourges FC — 8 pts, 10 matchs joués
-16. Canet RFC — 7 pts, 10 matchs joués
-17. Istres — 6 pts, 10 matchs joués
-18. Exempt — 0 pts, 0 matchs joués
-
-### Football · National 2 · Poule D (29 nov. 2026 · Foot-National)
-
-1. Lille — 18 pts, 8 matchs joués
-2. Balagne — 17 pts, 8 matchs joués
-3. Croix — 14 pts, 7 matchs joués
-4. Red Star FC — 14 pts, 8 matchs joués
-5. St Quentin O. — 13 pts, 8 matchs joués
-6. Steenvoorde — 13 pts, 8 matchs joués
-7. St Amand — 11 pts, 8 matchs joués
-8. Versailles — 9 pts, 8 matchs joués
-9. C Chartres — 8 pts, 8 matchs joués
-10. Bastia SC — 8 pts, 8 matchs joués
-11. Oissel — 8 pts, 8 matchs joués
-12. Saint Ouen Aumone — 7 pts, 8 matchs joués
-13. Vimy — 7 pts, 7 matchs joués
-14. Deauville-Trouville — 6 pts, 8 matchs joués
-
-### Football · National 2 · Poule E (29 nov. 2026 · Foot-National)
-
-1. APM Metz — 18 pts, 7 matchs joués
-2. Neuilly Marne — 15 pts, 7 matchs joués
-3. Nancy — 13 pts, 7 matchs joués
-4. Strasbourg — 13 pts, 7 matchs joués
-5. Ivry — 10 pts, 7 matchs joués
-6. Aubervilliers — 9 pts, 7 matchs joués
-7. Torcy — 9 pts, 7 matchs joués
-8. Belfort — 9 pts, 7 matchs joués
-9. Mulhouse — 9 pts, 7 matchs joués
-10. Metz — 7 pts, 7 matchs joués
-11. Charleville Prix OAM — 7 pts, 7 matchs joués
-12. Drancy — 7 pts, 7 matchs joués
-13. Sochaux — 5 pts, 7 matchs joués
-14. Thaon — 3 pts, 7 matchs joués
-
-### Volley · Ligue AM (29 nov. 2026 · FFVolley)
-
-1. AS CANNES Volley-Ball — 19 pts, 8 matchs joués
-2. TOURS Volley-Ball — 19 pts, 8 matchs joués
-3. SPACER'S TOULOUSE Volley-Ball — 19 pts, 8 matchs joués
-4. NICE Volley-Ball — 19 pts, 8 matchs joués
-5. SAEMS TOURCOING VB LILLE METROPOLE — 18 pts, 8 matchs joués
-6. CHAUMONT VB 52 HAUTE-MARNE — 15 pts, 8 matchs joués
-7. ALTERNA STADE POITEVIN VB — 15 pts, 8 matchs joués
-8. ST NAZAIRE VB ATLANTIQUE — 11 pts, 8 matchs joués
-9. MONTPELLIER HERAULT SCV — 7 pts, 8 matchs joués
-10. PARIS Volley — 7 pts, 8 matchs joués
-11. ROYAN ATLANTIQUE Volley-Ball — 6 pts, 8 matchs joués
-12. PLESSIS-ROBINSON Volley-Ball — 5 pts, 8 matchs joués
-13. NARBONNE Volley — 4 pts, 8 matchs joués
-14. ARAGO DE SETE — 4 pts, 8 matchs joués
-
-### Volley · Ligue BM (29 nov. 2026 · FFVolley)
-
-1. REIMS Volley 51 — 19 pts, 8 matchs joués
-2. FREJUS VAR Volley — 19 pts, 8 matchs joués
-3. MARTIGUES Volley-Ball — 18 pts, 8 matchs joués
-4. SAINT-QUENTIN Volley — 14 pts, 8 matchs joués
-5. RENNES Etudiants Club VB — 14 pts, 8 matchs joués
-6. GRAND NANCY Volley-Ball — 13 pts, 8 matchs joués
-7. VBC CHALON-SUR-SAÔNE — 11 pts, 8 matchs joués
-8. Gazelec F.C. AJACCIO — 10 pts, 8 matchs joués
-9. CAMBRAI Volley — 7 pts, 8 matchs joués
-10. AS ILLACAISE VB — 7 pts, 8 matchs joués
-11. HARNES Volley-Ball — 4 pts, 8 matchs joués
-12. FRANCE AVENIR — 2 pts, 8 matchs joués
-
-### Volley · Élite Avenir · Poule A (29 nov. 2026 · FFVolley)
-
-1. PUC VOLLEY-BALL — 15 pts, 6 matchs joués
-2. TOURS VOLLEY-BALL — 14 pts, 7 matchs joués
-3. RENNES ETUDIANTS CLUB — 12 pts, 6 matchs joués
-4. TOURCOING VOLLEY-BALL L.M. — 11 pts, 6 matchs joués
-5. PLESSIS-ROBINSON VOLLEY-BALL — 10 pts, 5 matchs joués
-6. ALTERNA STADE POITEVIN VOLLEY BALL — 9 pts, 6 matchs joués
-7. CHAUMONT VOLLEY-BALL 52 — 7 pts, 5 matchs joués
-8. REIMS VOLLEY 51 — 6 pts, 6 matchs joués
-9. ST NAZAIRE VB ATLANTIQUE — 6 pts, 6 matchs joués
-10. VOLLEY CLUB DE CAMBRAI — 3 pts, 5 matchs joués
-11. GRAND NANCY VOLLEY-BALL — 3 pts, 6 matchs joués
-
-### Volley · Nationale 2 masculine · Poule B (29 nov. 2026 · FFVolley)
-
-1. EPINAL GOLBEY VOLLEY-BALL (EGVB) — 24 pts, 8 matchs joués
-2. VOLLEY-CLUB CREUTZWALD — 17 pts, 7 matchs joués
-3. PUC VOLLEY-BALL 3 — 15 pts, 7 matchs joués
-4. VINCENNES VOLLEY CLUB — 12 pts, 7 matchs joués
-5. VIE AU GRAND AIR DE ST MAUR — 11 pts, 7 matchs joués
-6. PARIS AMICALE CAMOU — 10 pts, 7 matchs joués
-7. PARIS VOLLEY CLUB — 10 pts, 7 matchs joués
-8. ACBB 2 — 8 pts, 7 matchs joués
-9. REIMS VOLLEY 51 3 — 8 pts, 7 matchs joués
-10. VB SENNECEY LE GRAND CANTON — 6 pts, 8 matchs joués
-11. AL CAUDRY VOLLEY-BALL 2 — 4 pts, 7 matchs joués
-12. CLUB ESPACE SPORTIF DE SUCY — 4 pts, 7 matchs joués
-
-### Volley · Nationale 3 féminine · Poule G (29 nov. 2026 · FFVolley)
-
-1. SPORTING CLUB NORD PARISIEN — 19 pts, 7 matchs joués
-2. GRAND NANCY VOLLEY-BALL — 17 pts, 7 matchs joués
-3. ACBB — 17 pts, 7 matchs joués
-4. VOLLEY-BALL LA ROCHETTE — 16 pts, 7 matchs joués
-5. US LOGNES VOLLEY-BALL — 16 pts, 7 matchs joués
-6. TREMBLAY ATHLETIQUE CLUB 2 — 12 pts, 7 matchs joués
-7. SPORTING CLUB PARIS VOLLEY — 9 pts, 7 matchs joués
-8. LEVALLOIS SPORTING CLUB — 9 pts, 7 matchs joués
-9. VOLLEY CLUB DE CAMBRAI — 5 pts, 7 matchs joués
-10. VILLERS COTTERETS VOLLEY-BALL — 3 pts, 7 matchs joués
-11. REIMS VOLLEY 51 — 2 pts, 7 matchs joués
-12. USM MALAKOFF — 1 pts, 7 matchs joués
-
-### Volley · Nationale 3 masculine · Poule C (29 nov. 2026 · FFVolley)
-
-1. PORTES DE L'ESSONNE VOLLEY-BALL — 21 pts, 7 matchs joués
-2. ANTONY VOLLEY — 21 pts, 7 matchs joués
-3. UNION SPORTIVE DE VILLEJUIF — 18 pts, 7 matchs joués
-4. VOLLEY CLUB CHENOVE — 17 pts, 7 matchs joués
-5. VBC CHALON SUR SAONE 2 — 11 pts, 7 matchs joués
-6. VOLLEY CLUB MACONNAIS — 11 pts, 8 matchs joués
-7. ENTENTE V.B.C. RILLIEUX — 7 pts, 7 matchs joués
-8. RIOM VOLLEY-BALL — 6 pts, 7 matchs joués
-9. CERCLE JULES FERRY FLEURY — 6 pts, 7 matchs joués
-10. U.S.ORLEANS VOLLEY-BALL — 5 pts, 6 matchs joués
-11. CLUB SPOR. FONTAINE LES DIJON — 3 pts, 7 matchs joués
-12. PATRONAGE LAIQUE 010 V.B. — 0 pts, 7 matchs joués
-
-### Volley · Prénationale féminine Grand Est · Poule A (29 nov. 2026 · FFVolley)
-
-1. CAM D'EPINAL — 22 pts, 8 matchs joués
-2. METZ VOLLEY-BALL — 19 pts, 7 matchs joués
-3. TERVILLE/FLORANGE 3 — 16 pts, 7 matchs joués
-4. SAINT-DIE 2 — 15 pts, 8 matchs joués
-5. ASVB YUTZ THIONVILLE — 11 pts, 7 matchs joués
-6. VILLERS — 8 pts, 7 matchs joués
-7. VANDOEUVRE/NANCY 4 — 7 pts, 7 matchs joués
-8. PONT-A-MOUSSON 2 — 6 pts, 7 matchs joués
-9. LUNEVILLE — 4 pts, 7 matchs joués
-10. CHAUMONT — 0 pts, 7 matchs joués
-
-### Volley · Prénationale masculine Grand Est · Poule A (29 nov. 2026 · FFVolley)
-
-1. YUTZ/THIONVILLE 2 — 21 pts, 7 matchs joués
-2. MAIZIERES 2 — 18 pts, 7 matchs joués
-3. SAINT-DIZIER — 16 pts, 7 matchs joués
-4. GRAND NANCY 4 — 13 pts, 7 matchs joués
-5. VILLERS 2 — 11 pts, 7 matchs joués
-6. REMIREMONT — 8 pts, 7 matchs joués
-7. CHAUMONT 3 — 6 pts, 7 matchs joués
-8. VANDOEUVRE/NANCY — 5 pts, 7 matchs joués
-9. EPINAL/GOLBEY 2 — 4 pts, 7 matchs joués
-10. PONT-A-MOUSSON — 3 pts, 7 matchs joués
-
-### Volley · Régionale féminine Grand Est · Poule A (29 nov. 2026 · FFVolley)
-
-1. TROYES — 15 pts, 5 matchs joués
-2. VANDOEUVRE 5 — 11 pts, 5 matchs joués
-3. GRAND NANCY 2 — 9 pts, 4 matchs joués
-4. SAINT DIE 4 — 8 pts, 4 matchs joués
-5. PONT A MOUSSON 3 — 3 pts, 3 matchs joués
-6. BAM VB — 3 pts, 4 matchs joués
-7. SAINT DIE 3 — 3 pts, 4 matchs joués
-8. GRAND NANCY 3 — -1 pts, 4 matchs joués
-9. VILLERS 2 — -2 pts, 3 matchs joués
-
-### Volley · Régionale masculine Grand Est · Poule A (29 nov. 2026 · FFVolley)
-
-1. PLVB TROYES 2 — 14 pts, 5 matchs joués
-2. CHAUMONT 4 — 12 pts, 4 matchs joués
-3. LUNEVILLE 1 — 10 pts, 5 matchs joués
-4. GRAND NANCY 5 — 9 pts, 5 matchs joués
-5. FROUARD POMPEY — 6 pts, 4 matchs joués
-6. EPINAL GOLBEY 3 — 6 pts, 5 matchs joués
-7. REMIREMONT — 0 pts, 3 matchs joués
-8. PLVB TROYES 3 — 0 pts, 3 matchs joués
-9. LUNEVILLE 2 — 0 pts, 4 matchs joués
-
-### Volley · Prénationale masculine Hauts-de-France · Poule B (29 nov. 2026 · FFVolley)
-
-1. LYS LEZ LANNOY 1 — 21 pts, 7 matchs joués
-2. VILLEREAU 1 — 17 pts, 7 matchs joués
-3. BEAUVAIS 2 — 16 pts, 7 matchs joués
-4. AMIENS METTROPOLE 3 — 14 pts, 7 matchs joués
-5. CAMBRAI 4 — 11 pts, 7 matchs joués
-6. BELLAING 2 — 9 pts, 7 matchs joués
-7. VILLENEUVE D'ASCQ 1 — 8 pts, 7 matchs joués
-8. TINQUEUX 1 — 3 pts, 6 matchs joués
-9. LAON 1 — 2 pts, 7 matchs joués
-10. SAINT QUENTIN 2 — 1 pts, 6 matchs joués
-
-### Volley · Régionale 1 masculine Hauts-de-France · Poule C (29 nov. 2026 · FFVolley)
-
-1. REIMS 5 — 19 pts, 7 matchs joués
-2. ORCHIES 1 — 16 pts, 7 matchs joués
-3. HELESMES 1 — 14 pts, 7 matchs joués
-4. CAUDRY 4 — 12 pts, 7 matchs joués
-5. CAMBRAI 5 — 11 pts, 5 matchs joués
-6. DOUAI 1 — 11 pts, 6 matchs joués
-7. FAMARS 3 — 10 pts, 6 matchs joués
-8. LE QUESNOY 1 — 5 pts, 7 matchs joués
-9. AULNOY LEZ VA 2 — 1 pts, 7 matchs joués
-10. NOYELLES SOUS LENS 1 — 0 pts, 7 matchs joués
-
-### Volley · Régionale 1 masculine Hauts-de-France · Poule D (29 nov. 2026 · FFVolley)
-
-1. VILLERS COTTERETS 1 — 20 pts, 7 matchs joués
-2. CAUDRY 3 — 18 pts, 7 matchs joués
-3. RANTIGNY-LIANCOURT 1 — 13 pts, 7 matchs joués
-4. BEAUVAIS 3 — 11 pts, 6 matchs joués
-5. COMPIEGNE 1 — 11 pts, 6 matchs joués
-6. REIMS 4 — 9 pts, 7 matchs joués
-7. LONGUEAU AMIENS 1 — 8 pts, 7 matchs joués
-8. AMIENS METROPOLE 4 — 6 pts, 6 matchs joués
-9. CHATEAU THIERRY 1 — 2 pts, 6 matchs joués
-10. TINQUEUX 2 — 1 pts, 7 matchs joués
-
-### Volley · Prénationale féminine Hauts-de-France · Poule B (29 nov. 2026 · FFVolley)
-
-1. BEAUVAIS 1 — 18 pts, 6 matchs joués
-2. MARCQ EN BAROEUL 3 — 18 pts, 7 matchs joués
-3. MOUVAUX 1 — 15 pts, 7 matchs joués
-4. SAINT ANDRE 1 — 14 pts, 6 matchs joués
-5. AULNOY LEZ VA 1 — 10 pts, 7 matchs joués
-6. FAMARS 1 — 7 pts, 5 matchs joués
-7. TINQUEUX 1 — 5 pts, 6 matchs joués
-8. VALENCIENNES 3 — 3 pts, 6 matchs joués
-9. VAL DE SAMBRE 1 — 3 pts, 7 matchs joués
-10. LONGUEAU AMIENS 2 — 3 pts, 7 matchs joués
-
-### Volley · Régionale 1 féminine Hauts-de-France · Poule C (29 nov. 2026 · FFVolley)
-
-1. ARRAS 1 — 18 pts, 6 matchs joués
-2. AMIENS METROPOLE 1 — 17 pts, 6 matchs joués
-3. SOISSONS 1 — 10 pts, 5 matchs joués
-4. LIEVIN 2 — 10 pts, 6 matchs joués
-5. TINQUEUX 2 — 6 pts, 5 matchs joués
-6. AGNY 1 — 6 pts, 7 matchs joués
-7. CAUDRY 2 — 5 pts, 5 matchs joués
-8. LA FERE 1 — 5 pts, 7 matchs joués
-9. SAINT QUENTIN 1 — 1 pts, 5 matchs joués
-10. VILLERS COTTERETS 2 Forfait Général — 0 pts, 0 matchs joués
-
-### Basket · Nationale masculine 1 · Poule A (29 nov. 2026 · FFBB)
-
-1. LOON PLAGE — 20 pts, 11 matchs joués
-2. SCABB — 20 pts, 11 matchs joués
-3. BOULOGNE-SUR-MER — 19 pts, 11 matchs joués
-4. BERCK — 17 pts, 11 matchs joués
-5. MULHOUSE BASKET AGGLOMERATION — 17 pts, 11 matchs joués
-
-### Basket · Nationale masculine 2 · Poule D (29 nov. 2026 · FFBB)
-
-1. CERGY-PONTOISE BB — 19 pts, 10 matchs joués
-2. ASA SOUFFELWEYERSHEIM — 18 pts, 11 matchs joués
-3. GENNEVILLIERS BASKET CLUB — 17 pts, 10 matchs joués
-4. METZ BC — 17 pts, 12 matchs joués
-5. TREMBLAY ATHLETIQUE CLUB — 16 pts, 10 matchs joués
+1. Français Volants — 20 pts, 9 matchs joués
+2. Hogly — 19 pts, 9 matchs joués
+3. Brest — 19 pts, 9 matchs joués
+4. Gaulois de Châlons-en-Champagne — 16 pts, 8 matchs joués
+5. Évry-Viry — 15 pts, 8 matchs joués
+6. Phénix de Reims — 10 pts, 8 matchs joués
+7. Luxembourg — 10 pts, 9 matchs joués
+8. Orléans — 7 pts, 9 matchs joués
+9. Wasquehal — 5 pts, 7 matchs joués
+10. Coqs de Courbevoie — 5 pts, 8 matchs joués
 
 ## Sources
 
@@ -1646,3 +1723,9 @@
 - [Hockey France – classement D2](https://www.hockeyfrance.com/competitions/championnats-seniors/d2/saison-reguliere/classements-2/?phase=728)
 - [FFF – Coupe de France](https://www.fff.fr/article/17728-le-7e-tour-est-en-action.html)
 - [Rolskanet – résultats roller hockey (FFRS)](https://www.rolskanet.fr/sportif/synthese/rencontres/LH)
+- [Footeo – Coupe de France](https://news.footeo.com/)
+- [SportCorico – Coupe du Grand Est](https://www.sportcorico.com/championnat/grand-est-coupe-du-grand-est-5/phase-lgef/poule-unique)
+- [BeBasket – LF2](https://www.bebasket.fr/ligue/lf2)
+- [BeBasket – Élite 2 (classement)](https://www.bebasket.fr/ligue/pro-b/classement)
+- [Beloud (presse régionale)](https://www.beloud.com/)
+- [SportCorico – Régional 1 féminin](https://www.sportcorico.com/championnat/grand-est-regional-1-feminine-idverde/phase-lgef/poule-unique)
